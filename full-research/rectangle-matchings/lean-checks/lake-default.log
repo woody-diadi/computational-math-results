@@ -1,0 +1,219 @@
+ℹ [1/254] Replayed Rectangle
+info: ./././lean/Rectangle.lean:378:0: 'RectangleMatchings.two_row_minimum' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: ./././lean/Rectangle.lean:379:0: 'RectangleMatchings.no_odd_by_odd' depends on axioms: [propext, Quot.sound]
+info: ./././lean/Rectangle.lean:380:0: 'RectangleMatchings.genuine_cut_parity' depends on axioms: [propext, Quot.sound]
+info: ./././lean/Rectangle.lean:381:0: 'RectangleMatchings.forced_interface_lower_bound' depends on axioms: [propext, Quot.sound]
+info: ./././lean/Rectangle.lean:382:0: 'RectangleMatchings.parity_defect_identity' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: ./././lean/Rectangle.lean:383:0: 'RectangleMatchings.reaches_parity_bound_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [3/254] Replayed Strip
+info: ./././lean/Strip.lean:138:0: 'RectangleStrip.words_spec' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: ./././lean/Strip.lean:139:0: 'RectangleStrip.words_nodup' depends on axioms: [propext, Quot.sound]
+info: ./././lean/Strip.lean:140:0: 'RectangleStrip.two_row_count' depends on axioms: [propext]
+ℹ [635/658] Replayed AllBoards
+info: ./././lean/AllBoards.lean:290:0: 'RectangleExact.orderedOptimal_spec' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: ./././lean/AllBoards.lean:291:0: 'RectangleExact.branch_at' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: ./././lean/AllBoards.lean:292:0: 'RectangleExact.branches_unique' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: ./././lean/AllBoards.lean:293:0: 'RectangleExact.optimal_spec' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: ./././lean/AllBoards.lean:294:0: 'RectangleExact.optimal_none' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [637/658] Replayed Path
+info: ./././lean/Path.lean:115:0: 'RectanglePath.no_holes' depends on axioms: [propext, Quot.sound]
+info: ./././lean/Path.lean:116:0: 'RectanglePath.one_hole' depends on axioms: [propext, Quot.sound]
+info: ./././lean/Path.lean:117:0: 'RectanglePath.two_holes' depends on axioms: [propext, Quot.sound]
+info: ./././lean/Path.lean:118:0: 'RectanglePath.even_before_odd' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [646/658] Replayed Layers
+info: ./././lean/Layers.lean:140:0: 'RectangleLayers.physical_layer_count' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: ./././lean/Layers.lean:141:0: 'RectangleLayers.prefix_step' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: ./././lean/Layers.lean:142:0: 'RectangleLayers.shape' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: ./././lean/Layers.lean:143:0: 'RectangleLayers.same_layer_step' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: ./././lean/Layers.lean:144:0: 'RectangleLayers.negative_step' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: ./././lean/Layers.lean:145:0: 'RectangleLayers.nonneg_step' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [847/918] Replayed LocalTriple
+info: ./././lean/LocalTriple.lean:78:0: 'RectangleLocalTriple.assigned_holes_count' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: ./././lean/LocalTriple.lean:79:0: 'RectangleLocalTriple.shorter_neighbor' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: ./././lean/LocalTriple.lean:80:0: 'RectangleLocalTriple.longer_neighbor' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: ./././lean/LocalTriple.lean:81:0: 'RectangleLocalTriple.holes_realizable' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [849/918] Replayed CutCounts
+info: ./././lean/CutCounts.lean:246:0: 'RectangleCutCounts.even_short_grid_lower' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: ./././lean/CutCounts.lean:247:0: 'RectangleCutCounts.odd_short_grid_lower' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: ./././lean/CutCounts.lean:248:0: 'RectangleCutCounts.forced_as_sum' depends on axioms: [propext, Quot.sound]
+info: ./././lean/CutCounts.lean:249:0: 'RectangleCutCounts.left_triangle' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: ./././lean/CutCounts.lean:250:0: 'RectangleCutCounts.middle' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: ./././lean/CutCounts.lean:251:0: 'RectangleCutCounts.right_triangle' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [851/918] Replayed Wires
+info: ./././lean/Wires.lean:165:0: 'RectangleWires.mate_neighbor' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: ./././lean/Wires.lean:166:0: 'RectangleWires.mate_involution' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: ./././lean/Wires.lean:167:0: 'RectangleWires.forward_cross_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: ./././lean/Wires.lean:168:0: 'RectangleWires.source_target' depends on axioms: [propext, Quot.sound]
+ℹ [853/918] Replayed Attainment
+info: ./././lean/Attainment.lean:135:0: 'RectangleAttainment.physicalMate_law' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [858/918] Replayed Bridge
+info: ./././lean/Bridge.lean:74:0: 'RectangleBridge.toList_perfect' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: ./././lean/Bridge.lean:75:0: 'RectangleBridge.straight_cost' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [860/918] Replayed Packed
+info: ./././lean/Packed.lean:104:0: 'RectanglePacked.official_physical' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: ./././lean/Packed.lean:105:0: 'RectanglePacked.low_witness' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [862/918] Replayed Minimum
+info: ./././lean/Minimum.lean:100:0: 'RectangleMinimum.official_cost' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: ./././lean/Minimum.lean:101:0: 'RectangleMinimum.even_short_exact_minimum' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: ./././lean/Minimum.lean:102:0: 'RectangleMinimum.odd_short_exact_minimum' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [864/918] Replayed Enumeration
+info: ./././lean/Enumeration.lean:94:0: 'RectangleEnumeration.straight_set_injective' depends on axioms: [propext, Quot.sound]
+info: ./././lean/Enumeration.lean:95:0: 'RectangleEnumeration.exact_interface_count' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [866/918] Replayed Residual
+info: ./././lean/Residual.lean:157:0: 'RectangleResidual.any_diag_eq_shots' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: ./././lean/Residual.lean:158:0: 'RectangleResidual.diagonal_solution_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: ./././lean/Residual.lean:159:0: 'RectangleResidual.diag_closed' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: ./././lean/Residual.lean:160:0: 'RectangleResidual.shots_uniq' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [868/918] Replayed Assembly
+info: ./././lean/Assembly.lean:160:0: 'RectangleAssembly.prescribed_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: ./././lean/Assembly.lean:161:0: 'RectangleAssembly.interface_count' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [870/918] Replayed Product
+info: ./././lean/Product.lean:220:0: 'RectangleProduct.count_pieces' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: ./././lean/Product.lean:221:0: 'RectangleProduct.count_product' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [872/918] Replayed CutProduct
+info: ./././lean/CutProduct.lean:62:0: 'RectangleCutProduct.full_factorization' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [874/918] Replayed Line
+info: ./././lean/Line.lean:125:0: 'RectangleLine.mask_closed' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: ./././lean/Line.lean:126:0: 'RectangleLine.physical_interval' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [876/918] Replayed Linewise
+info: ./././lean/Linewise.lean:62:0: 'RectangleLinewise.closed_slices' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: ./././lean/Linewise.lean:63:0: 'RectangleLinewise.prescribed_linewise' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [878/918] Replayed Rows
+info: ./././lean/Rows.lean:83:0: 'RectangleRows.row_hole' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: ./././lean/Rows.lean:84:0: 'RectangleRows.odd_row_hole' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [880/918] Replayed Pair
+info: ./././lean/Pair.lean:189:0: 'RectanglePair.plateau_pair_winners' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: ./././lean/Pair.lean:190:0: 'RectanglePair.plateau_pair_count' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [882/918] Replayed Two
+info: ./././lean/Two.lean:35:0: 'RectangleTwo.even_row_holes' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [884/918] Replayed Independent
+info: ./././lean/Independent.lean:78:0: 'RectangleIndependent.closed_free_union' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [886/918] Replayed Triple
+info: ./././lean/Triple.lean:103:0: 'RectangleTriple.triple_completion' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [888/918] Replayed TripleEdges
+info: ./././lean/TripleEdges.lean:111:0: 'RectangleTripleEdges.classify' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: ./././lean/TripleEdges.lean:112:0: 'RectangleTripleEdges.two_as_pair' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [890/918] Replayed TripleCount
+info: ./././lean/TripleCount.lean:175:0: 'RectangleTripleCount.triple_winners' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: ./././lean/TripleCount.lean:176:0: 'RectangleTripleCount.ramp_triple_count' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [892/918] Replayed Transpose
+info: ./././lean/Transpose.lean:100:0: 'RectangleTranspose.winners_transpose' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: ./././lean/Transpose.lean:101:0: 'RectangleTranspose.count_transpose' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [894/918] Replayed Factors
+info: ./././lean/Factors.lean:58:0: 'RectangleFactors.even_line_winners' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: ./././lean/Factors.lean:59:0: 'RectangleFactors.reflected_ramp' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: ./././lean/Factors.lean:60:0: 'RectangleFactors.ramp_product' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [896/918] Replayed Family
+info: ./././lean/Family.lean:77:0: 'RectangleFamily.count_family' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [898/918] Replayed Zones
+info: ./././lean/Zones.lean:102:0: 'RectangleZones.zone_unique' depends on axioms: [propext, Quot.sound]
+info: ./././lean/Zones.lean:103:0: 'RectangleZones.piece_cover' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [900/918] Replayed ZoneSizes
+info: ./././lean/ZoneSizes.lean:90:0: 'RectangleZoneSizes.piece_value' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: ./././lean/ZoneSizes.lean:91:0: 'RectangleZoneSizes.all_piece_product' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [902/918] Replayed ZoneFlags
+info: ./././lean/ZoneFlags.lean:108:0: 'RectangleZoneFlags.every_optimal_edge' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [904/918] Replayed Quarter
+info: ./././lean/Quarter.lean:46:0: 'RectangleQuarter.count_four' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [908/918] Replayed OddZones
+info: ./././lean/OddZones.lean:65:0: 'RectangleOddZones.piece_cover' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [910/918] Replayed OddSizes
+info: ./././lean/OddSizes.lean:101:0: 'RectangleOddSizes.all_piece_product' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [912/918] Replayed OddFlags
+info: ./././lean/OddFlags.lean:103:0: 'RectangleOddFlags.every_optimal_edge' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [914/918] Replayed OddShort
+info: ./././lean/OddShort.lean:57:0: 'RectangleOddShort.count_odd_short' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [916/918] Replayed OddArea
+info: ./././lean/OddArea.lean:50:0: 'RectangleOddArea.odd_by_odd_no_matching' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [968/1144] Replayed Transfer
+info: ./././lean/Transfer.lean:88:0: 'RectangleTransfer.D_physical' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: ./././lean/Transfer.lean:89:0: 'RectangleTransfer.C_physical' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: ./././lean/Transfer.lean:90:0: 'RectangleTransfer.runs_matrix' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [970/1144] Replayed Ports
+info: ./././lean/Ports.lean:93:0: 'RectanglePorts.frame_count' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [972/1144] Replayed CapGeometry
+info: ./././lean/CapGeometry.lean:53:0: 'RectangleCapGeometry.middle_slice' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [974/1144] Replayed AnyParity
+info: ./././lean/AnyParity.lean:55:0: 'RectangleAnyParity.cut_parity' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [976/1144] Replayed EvenZones
+info: ./././lean/EvenZones.lean:69:0: 'RectangleEvenZones.piece_cover' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [978/1144] Replayed EvenFlags
+info: ./././lean/EvenFlags.lean:78:0: 'RectangleEvenFlags.every_optimal_edge' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [980/1144] Replayed EvenSizes
+info: ./././lean/EvenSizes.lean:92:0: 'RectangleEvenSizes.all_piece_product' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [982/1144] Replayed EvenCapFactor
+info: ./././lean/EvenCapFactor.lean:50:0: 'RectangleEvenCapFactor.count_factor' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [984/1144] Replayed PortEdges
+info: ./././lean/PortEdges.lean:106:0: 'RectanglePortEdges.edges_card' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [986/1144] Replayed CapParity
+info: ./././lean/CapParity.lean:64:0: 'RectangleCapParity.compulsory' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [988/1144] Replayed CapCoordinates
+info: ./././lean/CapCoordinates.lean:84:0: 'RectangleCapCoordinates.cost_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: ./././lean/CapCoordinates.lean:85:0: 'RectangleCapCoordinates.per_cut' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [990/1144] Replayed PortClosure
+info: ./././lean/PortClosure.lean:111:0: 'RectanglePortClosure.complete_edges' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [992/1144] Replayed Observed
+info: ./././lean/Observed.lean:118:0: 'RectangleObserved.from_image' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [994/1144] Replayed DecodePorts
+info: ./././lean/DecodePorts.lean:133:0: 'RectangleDecodePorts.exact_chart' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [996/1144] Replayed CapWinning
+info: ./././lean/CapWinning.lean:41:0: 'RectangleCapWinning.winning_exact_cost' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [998/1144] Replayed CapCount
+info: ./././lean/CapCount.lean:74:0: 'RectangleCapCount.count_matrix' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [1515/1518] Replayed ScalarMGF
+info: ./././lean/ScalarMGF.lean:332:0: 'RectangleScalar.PS' depends on axioms: [propext, Quot.sound]
+info: ./././lean/ScalarMGF.lean:333:0: 'RectangleScalar.t' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: ./././lean/ScalarMGF.lean:334:0: 'RectangleScalar.u' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: ./././lean/ScalarMGF.lean:335:0: 'RectangleScalar.S' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: ./././lean/ScalarMGF.lean:336:0: 'RectangleScalar.B' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: ./././lean/ScalarMGF.lean:337:0: 'RectangleScalar.S_zero' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: ./././lean/ScalarMGF.lean:338:0: 'RectangleScalar.S_succ' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: ./././lean/ScalarMGF.lean:339:0: 'RectangleScalar.geom' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: ./././lean/ScalarMGF.lean:340:0: 'RectangleScalar.B_polynomial' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: ./././lean/ScalarMGF.lean:341:0: 'RectangleScalar.B_constant' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: ./././lean/ScalarMGF.lean:342:0: 'RectangleScalar.Ev' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: ./././lean/ScalarMGF.lean:343:0: 'RectangleScalar.Od' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: ./././lean/ScalarMGF.lean:344:0: 'RectangleScalar.v' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: ./././lean/ScalarMGF.lean:345:0: 'RectangleScalar.v_even' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: ./././lean/ScalarMGF.lean:346:0: 'RectangleScalar.v_odd' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: ./././lean/ScalarMGF.lean:347:0: 'RectangleScalar.Cev' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: ./././lean/ScalarMGF.lean:348:0: 'RectangleScalar.Cod' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: ./././lean/ScalarMGF.lean:349:0: 'RectangleScalar.sum_pairs' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: ./././lean/ScalarMGF.lean:350:0: 'RectangleScalar.Dact' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: ./././lean/ScalarMGF.lean:351:0: 'RectangleScalar.Cact' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: ./././lean/ScalarMGF.lean:352:0: 'RectangleScalar.Cact_eq' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: ./././lean/ScalarMGF.lean:353:0: 'RectangleScalar.Dact_even' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: ./././lean/ScalarMGF.lean:354:0: 'RectangleScalar.Dact_odd' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: ./././lean/ScalarMGF.lean:355:0: 'RectangleScalar.Cact_v_even' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: ./././lean/ScalarMGF.lean:356:0: 'RectangleScalar.Cact_v_odd' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: ./././lean/ScalarMGF.lean:357:0: 'RectangleScalar.range_prefix' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: ./././lean/ScalarMGF.lean:358:0: 'RectangleScalar.range_suffix' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: ./././lean/ScalarMGF.lean:359:0: 'RectangleScalar.v_sol_even' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: ./././lean/ScalarMGF.lean:360:0: 'RectangleScalar.v_sol_odd' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: ./././lean/ScalarMGF.lean:361:0: 'RectangleScalar.v_sol' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: ./././lean/ScalarMGF.lean:362:0: 'RectangleScalar.d' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: ./././lean/ScalarMGF.lean:363:0: 'RectangleScalar.c' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: ./././lean/ScalarMGF.lean:364:0: 'RectangleScalar.d_apply' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: ./././lean/ScalarMGF.lean:365:0: 'RectangleScalar.c_apply' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: ./././lean/ScalarMGF.lean:366:0: 'RectangleScalar.V' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: ./././lean/ScalarMGF.lean:367:0: 'RectangleScalar.V_eq' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: ./././lean/ScalarMGF.lean:368:0: 'RectangleScalar.sum_S' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: ./././lean/ScalarMGF.lean:369:0: 'RectangleScalar.sum_v' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: ./././lean/ScalarMGF.lean:370:0: 'RectangleScalar.row' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: ./././lean/ScalarMGF.lean:371:0: 'RectangleScalar.row_zero' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: ./././lean/ScalarMGF.lean:372:0: 'RectangleScalar.row_mul' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: ./././lean/ScalarMGF.lean:373:0: 'RectangleScalar.row_succ' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: ./././lean/ScalarMGF.lean:374:0: 'RectangleScalar.V_coeff' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: ./././lean/ScalarMGF.lean:375:0: 'RectangleScalar.A' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: ./././lean/ScalarMGF.lean:376:0: 'RectangleScalar.generating_series' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: ./././lean/ScalarMGF.lean:377:0: 'RectangleScalar.scalar_mother' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: ./././lean/ScalarMGF.lean:378:0: 'RectangleScalar.scalar_coefficient' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: ./././lean/ScalarMGF.lean:379:0: 'RectangleScalar.scalar_ports' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [1517/1518] Built RectangleRelease
+info: ./././lean/RectangleRelease.lean:40:0: 'RectangleRelease.transpose_count' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: ./././lean/RectangleRelease.lean:41:0: 'RectangleRelease.four_cases' depends on axioms: [propext, Quot.sound]
+info: ./././lean/RectangleRelease.lean:42:0: 'RectangleRelease.physical_scalar' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: ./././lean/RectangleRelease.lean:43:0: 'RectangleQuarter.count_four' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: ./././lean/RectangleRelease.lean:44:0: 'RectangleOddShort.count_odd_short' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: ./././lean/RectangleRelease.lean:45:0: 'RectangleOddArea.odd_by_odd_no_matching' depends on axioms: [propext, Classical.choice, Quot.sound]
+Build completed successfully.

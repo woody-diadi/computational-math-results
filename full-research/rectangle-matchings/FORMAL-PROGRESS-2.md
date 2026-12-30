@@ -1,0 +1,9 @@
+# Stage 2: actual-grid closed lower bounds, coordinates and ramp local counts
+
+This overlay is applied *after* the initial rectangle proof package. It does not replace earlier proofs. It adds three source modules to the Lake targets.
+
+- **The lower-bound half of the complete manuscript formula, on all sizes**, is now machine checked, not a test on small boards. For 2m×b (m>0, 2m≤b), every real matching has at least 2m straight tiles for even m and at least b for odd m. For (2m+1)×(2m+2s), s>0, every matching has at least 2m+s+(m mod 2). See `even_short_grid_lower`, `odd_short_grid_lower` in `lean/CutCounts.lean`. The calculation is connected to the actual labelled grid from `Rectangle.lean`, through each individual physical cut and its precise layer cardinal.
+- `lean/Layers.lean` constructs a bijection between actual cells on c-r=d and a linearly ordered path, proves the all-rectangle ramp/plateau profile, and proves both forward neighbor index rules from the physical grid adjacency (not as abstract hypotheses).
+- `lean/LocalTriple.lean` gives the j(j+1) count of the two labelled assignments of even-before-odd holes on a middle path of length 2j, proves genuine diagonal completion for each hole pair using `Path.lean` and proves unique even neighbor selection on either side. This is local combinatorics, not the global rectangular minimizer bijection.
+
+All three modules passed strict Lean 4.19.0; logs list ordinary foundational axioms, no imported conjecture or proof gap. For the **whole** paper the main open Lean obligations remain global attainment of those lower bounds outside the strip cases, exhaustiveness and count of global glued matchings, and the scalar generating-function evaluation of the transfer matrix. An all-sizes exact executable solver is already formal in the first overlay; it is a different claim.

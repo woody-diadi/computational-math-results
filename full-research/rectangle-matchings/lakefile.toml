@@ -1,0 +1,236 @@
+name = "rectanglematchings"
+version = "1.0.0"
+defaultTargets = ["Rectangle", "Strip", "AllBoards", "Path", "Layers", "LocalTriple", "CutCounts", "Wires", "Attainment", "Bridge", "Packed", "Minimum", "Enumeration", "Residual", "Assembly", "Product", "CutProduct", "Line", "Linewise", "Rows", "Pair", "Two", "Independent", "Triple", "TripleEdges", "TripleCount", "Transpose", "Factors", "Family", "Zones", "ZoneSizes", "ZoneFlags", "Quarter", "GeneralSlabs", "OddZones", "OddSizes", "OddFlags", "OddShort", "OddArea", "Transfer", "Ports", "CapGeometry", "AnyParity", "EvenZones", "EvenFlags", "EvenSizes", "EvenCapFactor", "PortEdges", "CapParity", "CapCoordinates", "PortClosure", "Observed", "DecodePorts", "CapWinning", "CapCount", "ScalarMGF", "RectangleRelease"]
+
+[[require]]
+name = "mathlib"
+git = "https://github.com/leanprover-community/mathlib4.git"
+rev = "c44e0c8ee63ca166450922a373c7409c5d26b00b"
+
+[[lean_lib]]
+name = "Rectangle"
+srcDir = "lean"
+
+[[lean_lib]]
+name = "Strip"
+srcDir = "lean"
+
+[[lean_lib]]
+name = "AllBoards"
+srcDir = "lean"
+
+[[lean_lib]]
+name = "Path"
+srcDir = "lean"
+
+[[lean_lib]]
+name = "Layers"
+srcDir = "lean"
+
+[[lean_lib]]
+name = "LocalTriple"
+srcDir = "lean"
+
+[[lean_lib]]
+name = "CutCounts"
+srcDir = "lean"
+
+[[lean_lib]]
+name = "Wires"
+srcDir = "lean"
+
+[[lean_lib]]
+name = "Attainment"
+srcDir = "lean"
+
+[[lean_lib]]
+name = "Bridge"
+srcDir = "lean"
+
+[[lean_lib]]
+name = "Packed"
+srcDir = "lean"
+
+[[lean_lib]]
+name = "Minimum"
+srcDir = "lean"
+
+[[lean_lib]]
+name = "Enumeration"
+srcDir = "lean"
+
+[[lean_lib]]
+name = "Residual"
+srcDir = "lean"
+
+[[lean_lib]]
+name = "Assembly"
+srcDir = "lean"
+
+[[lean_lib]]
+name = "Product"
+srcDir = "lean"
+
+[[lean_lib]]
+name = "CutProduct"
+srcDir = "lean"
+
+[[lean_lib]]
+name = "Line"
+srcDir = "lean"
+
+[[lean_lib]]
+name = "Linewise"
+srcDir = "lean"
+
+[[lean_lib]]
+name = "Rows"
+srcDir = "lean"
+
+[[lean_lib]]
+name = "Pair"
+srcDir = "lean"
+
+[[lean_lib]]
+name = "Two"
+srcDir = "lean"
+
+[[lean_lib]]
+name = "Independent"
+srcDir = "lean"
+
+[[lean_lib]]
+name = "Triple"
+srcDir = "lean"
+
+[[lean_lib]]
+name = "TripleEdges"
+srcDir = "lean"
+
+[[lean_lib]]
+name = "TripleCount"
+srcDir = "lean"
+
+[[lean_lib]]
+name = "Transpose"
+srcDir = "lean"
+
+[[lean_lib]]
+name = "Factors"
+srcDir = "lean"
+
+[[lean_lib]]
+name = "Family"
+srcDir = "lean"
+
+[[lean_lib]]
+name = "Zones"
+srcDir = "lean"
+
+[[lean_lib]]
+name = "ZoneSizes"
+srcDir = "lean"
+
+[[lean_lib]]
+name = "ZoneFlags"
+srcDir = "lean"
+
+[[lean_lib]]
+name = "Quarter"
+srcDir = "lean"
+
+[[lean_lib]]
+name = "GeneralSlabs"
+srcDir = "lean"
+
+[[lean_lib]]
+name = "OddZones"
+srcDir = "lean"
+
+[[lean_lib]]
+name = "OddSizes"
+srcDir = "lean"
+
+[[lean_lib]]
+name = "OddFlags"
+srcDir = "lean"
+
+[[lean_lib]]
+name = "OddShort"
+srcDir = "lean"
+
+[[lean_lib]]
+name = "OddArea"
+srcDir = "lean"
+
+[[lean_lib]]
+name = "Transfer"
+srcDir = "lean"
+
+[[lean_lib]]
+name = "Ports"
+srcDir = "lean"
+
+[[lean_lib]]
+name = "CapGeometry"
+srcDir = "lean"
+
+[[lean_lib]]
+name = "AnyParity"
+srcDir = "lean"
+
+[[lean_lib]]
+name = "EvenZones"
+srcDir = "lean"
+
+[[lean_lib]]
+name = "EvenFlags"
+srcDir = "lean"
+
+[[lean_lib]]
+name = "EvenSizes"
+srcDir = "lean"
+
+[[lean_lib]]
+name = "EvenCapFactor"
+srcDir = "lean"
+
+[[lean_lib]]
+name = "PortEdges"
+srcDir = "lean"
+
+[[lean_lib]]
+name = "CapParity"
+srcDir = "lean"
+
+[[lean_lib]]
+name = "CapCoordinates"
+srcDir = "lean"
+
+[[lean_lib]]
+name = "PortClosure"
+srcDir = "lean"
+
+[[lean_lib]]
+name = "Observed"
+srcDir = "lean"
+
+[[lean_lib]]
+name = "DecodePorts"
+srcDir = "lean"
+
+[[lean_lib]]
+name = "CapWinning"
+srcDir = "lean"
+
+[[lean_lib]]
+name = "CapCount"
+srcDir = "lean"
+
+[[lean_lib]]
+name = "ScalarMGF"
+srcDir = "lean"
+
+[[lean_lib]]
+name = "RectangleRelease"
+srcDir = "lean"
