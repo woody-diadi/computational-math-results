@@ -38,4 +38,4 @@ Compare stdout with `checks/expected.txt` and `lean/axioms.txt` respectively. Le
 
 [短投稿稿 / Submission draft](../../submission/piecewise-returns/)
 
-Project credit: John DI (research direction and organization); AI-assisted mathematical derivation and drafting; Dot coordinated verification and review. Original prose CC BY 4.0 and original code MIT; third-party materials retain their own terms. Editorial release and submission remain pending.
+Project credit: John DI (research direction and organization); AI-assisted mathematical derivation and drafting; Dot coordinated verification and review. Original prose CC BY 4.0 and original code MIT; third-party materials retain their own terms. Public research draft released on 2026-12-31. Public availability does not imply journal submission, acceptance, or external peer review.
