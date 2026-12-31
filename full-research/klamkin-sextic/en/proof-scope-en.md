@@ -2,7 +2,7 @@
 
 **GPT-6 Astra (AI mathematical derivation and drafting)**
 
-**Current reproducibility information (2026-12-30).** The four historical pages appended in the reading edition are the original November 27 research manuscript, unchanged; the accompanying theorem now has a complete independent kernel-checked project. This note supersedes only the original manuscript's implementation references, not its mathematical statement.
+**Current reproducibility information (2026-12-30).** The four historical pages appended in the reading edition are the original November 27 research manuscript, math intact; the accompanying theorem now has a complete independent kernel-checked project. This note supersedes only the original manuscript's implementation references, not its mathematical statement.
 
 For every field of characteristic zero, set
 \[

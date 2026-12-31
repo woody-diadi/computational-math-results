@@ -1,8 +1,8 @@
 # Klamkin 对称六次式绝对不可约
 
-[短投稿稿](../../submission/klamkin-sextic/) · [英文完整阅读版：当前范围说明＋原论文](en/paper-en-with-scope.pdf) · [中文完整阅读版：当前范围说明＋原论文](zh/paper-zh-with-scope.pdf) · [英文历史原论文](en/paper-en.pdf) · [中文历史原论文](zh/paper-zh.pdf) · [英文推导](en/note-en.pdf) · [中文推导](zh/note-zh.pdf)
+[短投稿稿](../../submission/klamkin-sextic/) · [英文完整阅读版：当前范围说明＋原论文](en/paper-en-with-scope.pdf) · [中文完整阅读版：当前范围说明＋原论文](zh/paper-zh-with-scope.pdf) · [英文独立原稿阅读版](en/paper-en.pdf) · [中文独立原稿阅读版](zh/paper-zh.pdf) · [英文推导](en/note-en.pdf) · [中文推导](zh/note-zh.pdf)
 
-当前范围说明：[English PDF](en/proof-scope-en.pdf) · [中文 PDF](zh/proof-scope-zh.pdf)。两篇阅读版均将更新贡献标注的一页 TeX 说明前置，原论文四页的文字、链接及渲染保持一致（仅阅读版前置说明调整）；不把历史原稿假称为新证书的重编。阅读版附录保留历史稿件原貌；当前公开的独立论文副本仅更新署名和末尾贡献说明。
+当前范围说明：[English PDF](en/proof-scope-en.pdf) · [中文 PDF](zh/proof-scope-zh.pdf)。两篇阅读版均将更新贡献标注的一页 TeX 说明前置，原论文四页的数学正文、公式、链接和段落排版保持原样，仅调整署名及末尾贡献说明；不把历史原稿假称为新证书的重编。阅读版的附录为同目录对应语言的独立论文副本；末页亦有贡献说明。原始稿件存档保持历史状态。
 
 **完整 Lean 项目：** [原题的定理陈述](lean/Klamkin.lean) · [从头复核说明](lean/README.md) · [内核审计](lean/audit.txt)。
 
