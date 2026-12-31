@@ -1,0 +1,38 @@
+Lean (version 4.19.0, x86_64-unknown-linux-gnu, commit 6caaee842e94, Release)
+CHECK Revival/Arithmetic.lean
+CHECK Revival/Rigidity.lean
+CHECK Revival/Cyclotomic.lean
+CHECK Revival/Descent.lean
+CHECK Revival/Matrix.lean
+CHECK Revival/Witnesses.lean
+CHECK Revival/Classification.lean
+CHECK Revival/Position.lean
+CHECK Revival/Offsets.lean
+CHECK Revival/Abelian.lean
+CHECK Revival/Unitary.lean
+CHECK Revival/AbelianUnitary.lean
+CHECK Revival/Phase.lean
+CHECK Revival/Spectrum.lean
+CHECK Revival/Three.lean
+CHECK Revival/LowRings.lean
+CHECK Revival/Parameters.lean
+CHECK Revival.lean
+'Revival.cycle_length_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Revival.two_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Revival.four_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Revival.three_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Revival.double_odd_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Revival.high_phase_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Revival.three_explicit' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Revival.upper_table' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Revival.recover_three' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Revival.unitary_normal_form' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Revival.normalized_unitary' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Revival.scalar_exact_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Revival.projective_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Revival.position_cycle_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Revival.abelian_reduction' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Revival.abelian_classification' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Revival.group_scalar_exact_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Revival.abelian_unitary_classification' depends on axioms: [propext, Classical.choice, Quot.sound]
+COMPLETE 18 MODULES

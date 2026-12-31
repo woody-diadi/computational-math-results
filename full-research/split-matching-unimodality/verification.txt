@@ -1,0 +1,20 @@
+2026-12-01
+
+Lean (version 4.19.0, x86_64-w64-windows-gnu, commit 6caaee842e94, Release)
+lean -DwarningAsError=true SplitMatchings.lean
+'SplitMatchings.maximalLists_spec' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SplitMatchings.maximalLists_nodup' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SplitMatchings.common_factor' depends on axioms: [propext, Quot.sound]
+'SplitMatchings.witness_289' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SplitMatchings.doslic_zubac_counterexample' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SplitMatchings.arbitrarily_deep_valleys' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SplitMatchings.free_iff_independent' depends on axioms: [propext, Classical.choice, Quot.sound]
+Exit code 0
+
+Python 3.12.3
+python verify.py
+Independent labelled-edge enumeration: 66 part-size pairs, b+c <= 10.
+Witness: all 145 coefficients agree by both methods.
+m[142:145] / F = (6471002, 6429400, 6511680); F = 227!/(2^85 * 85!) > 0.
+Six parameter substitutions agree with the universal Lean theorem.
+Exit code 0

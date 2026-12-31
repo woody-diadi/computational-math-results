@@ -1,0 +1,29 @@
+Lean (version 4.19.0, x86_64-unknown-linux-gnu, commit 6caaee842e94, Release)
+CHECK Klamkin/Basic.lean
+CHECK Klamkin/Certificate.lean
+CHECK Klamkin/Evaluation.lean
+CHECK Klamkin/Generic.lean
+CHECK Klamkin/Moments.lean
+'Klamkin.relation' depends on axioms: [propext, Classical.choice, Quot.sound]
+CHECK Klamkin.lean
+'Klamkin.problem2014b' depends on axioms: [propext, Classical.choice, Quot.sound]
+CHECK Audit.lean
+Klamkin.relation.{u_1} {K : Type u_1} [Field K] [CharZero K] (P Q : Klamkin.Ternary K)
+  (hP : MvPolynomial.totalDegree P ≤ 5) (hQ : MvPolynomial.totalDegree Q ≤ 5) (hPQ : Klamkin.Lp P + Klamkin.Lq Q = 0)
+  (k : Fin 5) : (Klamkin.line P).coeff (Klamkin.index k) = ↑(Klamkin.multiplier k) * (Klamkin.line P).coeff 0
+Klamkin.irreducible_sextic.{u_2} (K : Type u_2) [Field K] [CharZero K] : Irreducible (Klamkin.form K)
+Klamkin.problem2014b.{u_2} (K : Type u_2) [Field K] [CharZero K] :
+  let x := MvPolynomial.X 0;
+  let y := MvPolynomial.X 1;
+  let z := MvPolynomial.X 2;
+  ∃ G, 2 * (x ^ 7 + y ^ 7 + z ^ 7) - 7 * x * y * z * (x ^ 4 + y ^ 4 + z ^ 4) = (x + y + z) * G ∧ Irreducible G
+'Klamkin.Certificate.node_values' does not depend on any axioms
+'Klamkin.Certificate.measuredP' depends on axioms: [propext, Quot.sound]
+'Klamkin.Certificate.measuredQ' depends on axioms: [propext, Quot.sound]
+'Klamkin.closed_form' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Klamkin.sampleP' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Klamkin.sampleQ' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Klamkin.relation' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Klamkin.irreducible_sextic' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Klamkin.problem2014b' depends on axioms: [propext, Classical.choice, Quot.sound]
+COMPLETE 7 MODULES

@@ -1,0 +1,4 @@
+Independent labelled-edge enumeration: 66 part-size pairs, b+c <= 10.
+Witness: all 145 coefficients agree by both methods.
+m[142:145] / F = (6471002, 6429400, 6511680); F = 227!/(2^85 * 85!) > 0.
+Six parameter substitutions agree with the universal Lean theorem.

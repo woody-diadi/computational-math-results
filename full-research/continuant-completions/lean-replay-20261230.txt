@@ -1,0 +1,29 @@
+Lean (version 4.19.0, x86_64-unknown-linux-gnu, commit 6caaee842e94, Release)
+CHECK ShearFibers/Linear.lean
+CHECK ShearFibers/Scalar.lean
+CHECK ShearFibers/Count.lean
+CHECK ShearFibers/Words.lean
+CHECK ShearFibers/Boundary.lean
+CHECK ShearFibers/Recovery.lean
+CHECK ShearFibers/Examples.lean
+CHECK ShearFibers.lean
+CHECK Audit.lean
+ShearFibers.completions_card {m : ℕ} [NeZero m] (P A B Q : List (ZMod m)) (G : ShearFibers.Mat (ZMod m))
+  (hG : Matrix.det G = 1) :
+  Nat.card (ShearFibers.Completions P A B Q G) = ShearFibers.countFormula (ShearFibers.wordSystem P A B Q G)
+'ShearFibers.completion_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ShearFibers.block_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ShearFibers.completionsEquiv' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ShearFibers.solutions_card' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ShearFibers.completions_card' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ShearFibers.unique_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ShearFibers.recoverable_card' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ShearFibers.prime_counts' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ShearFibers.four_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ShearFibers.four_field_card' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ShearFibers.solutions_card_at' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ShearFibers.word_recoverable_card' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ShearFibers.four_not_field_power' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ShearFibers.twelve_six' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ShearFibers.twelve_empty' depends on axioms: [propext, Classical.choice, Quot.sound]
+COMPLETE 9 MODULES

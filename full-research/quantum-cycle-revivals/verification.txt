@@ -1,0 +1,102 @@
+齐次二态量子游走完全复现 / Exact revival of homogeneous two-state walks
+Local verification, 2026-12-01
+
+1. Pinned dependencies and kernel checking
+Lean 4.19.0 with mathlib4 c44e0c8ee63ca166450922a373c7409c5d26b00b.
+The eight transitive dependency commits and mathlib itself match lake-manifest.json.
+This replay began with a fresh directory for all project .olean files.
+Command for each source in dependency order: lean -DwarningAsError=true -o <object> <source>
+All 18 project sources were checked. The 18 dependency reports below are emitted by #print axioms.
+A separate source scan after omitting comments found no sorry/admit, project axiom declarations,
+native_decide or unsafe definitions.
+
+Lean (version 4.19.0, x86_64-w64-windows-gnu, commit 6caaee842e94, Release)
+CHECK  Revival/Arithmetic.lean
+CHECK  Revival/Rigidity.lean
+CHECK  Revival/Cyclotomic.lean
+CHECK  Revival/Descent.lean
+CHECK  Revival/Matrix.lean
+CHECK  Revival/Witnesses.lean
+CHECK  Revival/Classification.lean
+CHECK  Revival/Phase.lean
+CHECK  Revival/Three.lean
+CHECK  Revival/Spectrum.lean
+CHECK  Revival/LowRings.lean
+CHECK  Revival/Position.lean
+CHECK  Revival/Offsets.lean
+CHECK  Revival/Abelian.lean
+CHECK  Revival/Unitary.lean
+CHECK  Revival/Parameters.lean
+CHECK  Revival/AbelianUnitary.lean
+CHECK  Revival.lean
+'Revival.cycle_length_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Revival.two_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Revival.four_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Revival.three_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Revival.double_odd_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Revival.high_phase_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Revival.three_explicit' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Revival.upper_table' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Revival.recover_three' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Revival.unitary_normal_form' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Revival.normalized_unitary' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Revival.scalar_exact_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Revival.projective_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Revival.position_cycle_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Revival.abelian_reduction' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Revival.abelian_classification' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Revival.group_scalar_exact_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Revival.abelian_unitary_classification' depends on axioms: [propext, Classical.choice, Quot.sound]
+Strict replay complete.
+
+2. Standard Lake build
+A separate project copy used the locked repositories, the compiled mathlib cache and the
+ProofWidgets frontend built from the locked source. Its project build directory began empty.
+The standard command was lake build. The project build output follows.
+
+✔ [2817/2835] Built Revival.Arithmetic
+✔ [2818/2835] Built Revival.Matrix
+✔ [2819/2835] Built Revival.Rigidity
+✔ [2820/2835] Built Revival.Witnesses
+✔ [2821/2835] Built Revival.Cyclotomic
+✔ [2822/2835] Built Revival.Descent
+✔ [2823/2835] Built Revival.Classification
+✔ [2824/2835] Built Revival.Phase
+✔ [2825/2835] Built Revival.Three
+✔ [2826/2835] Built Revival.Spectrum
+✔ [2827/2835] Built Revival.Position
+✔ [2828/2835] Built Revival.Unitary
+✔ [2829/2835] Built Revival.Offsets
+✔ [2830/2835] Built Revival.LowRings
+✔ [2831/2835] Built Revival.Abelian
+✔ [2832/2835] Built Revival.Parameters
+✔ [2833/2835] Built Revival.AbelianUnitary
+ℹ [2834/2835] Built Revival
+Build completed successfully.
+
+3. Independent position dynamics
+Command: python verify.py
+The calculation uses exact rational coordinates and tests both origin columns at every positive time.
+
+Python 3.12.3
+C02  bias 1/2 + (0) sqrt(5)  first return 4
+C03  bias 1/3 + (0) sqrt(5)  first return 12
+C04  bias 1/2 + (0) sqrt(5)  first return 8
+C05  bias 1/2 + (-1/10) sqrt(5)  first return 60
+C05  bias 1/2 + (1/10) sqrt(5)  first return 60
+C06  bias 1/3 + (0) sqrt(5)  first return 12
+C08  bias 1/2 + (0) sqrt(5)  first return 24
+C10  bias 1/2 + (-1/10) sqrt(5)  first return 60
+C10  bias 1/2 + (1/10) sqrt(5)  first return 60
+C03  golden trace triple  first return 30
+C06  golden trace triple  first return 30
+Z/5 x Z/7, jumps (1,1) and (0,1), first return 420
+
+4. Manuscripts
+Typst 0.15.2 compiled all four manuscripts without warnings. All 20 pages were opened with
+pypdf and rendered at 105 dpi with Poppler for visual inspection. SHA-256 for the PDFs follows.
+
+derivation-en.pdf  2 pages   e890a54235e625a2a0ef2f99de172d1dcebfced40b0347fa1bd25a66beede927
+derivation-zh.pdf  2 pages   c94ccd8861be7808c8c6f35942506ed0e4945915684b7ad6754dae35b942965b
+paper-en.pdf       8 pages   716be644be7c1d3ea4b2eca419f42a2a091ba5e8583cb51227ee35e7e1693870
+paper-zh.pdf       8 pages   cc18109017e600529436c79d9a7031d73a50f1c2dea65fba810a45cf96e81c76

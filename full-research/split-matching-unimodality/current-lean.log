@@ -1,0 +1,7 @@
+'SplitMatchings.maximalLists_spec' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SplitMatchings.maximalLists_nodup' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SplitMatchings.common_factor' depends on axioms: [propext, Quot.sound]
+'SplitMatchings.witness_289' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SplitMatchings.doslic_zubac_counterexample' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SplitMatchings.arbitrarily_deep_valleys' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SplitMatchings.free_iff_independent' depends on axioms: [propext, Classical.choice, Quot.sound]
