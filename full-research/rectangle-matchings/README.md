@@ -1,6 +1,6 @@
 # Extremal matchings on arbitrary rectangles
 
-[English PDF](paper-en.pdf) · [English text](paper-en.md) · [中文 PDF](paper-zh.pdf) · [中文正文](paper-zh.md)
+[中文 zh](zh/) · [PDF](zh/paper-zh.pdf) · [Markdown](zh/paper-zh.md) | [English en](en/) · [PDF](en/paper-en.pdf) · [Markdown](en/paper-en.md)
 
 This paper extends the earlier square result to all labelled rectangular boards $a\times b$ with $1\le a\le b$. Only horizontal, vertical, and down-right diagonal tiles are allowed. It determines the minimum number of straight tiles and the count of minimizers.
 
@@ -16,7 +16,7 @@ The square specialization in Section 6 is already covered by the cited public pr
 
 Run `python3 verify.py` (Python standard library only). The formulas are checked by an independent grid-frontier recursion on all 132 rectangles with $1\le a\le11$, $a\le b\le17$, including 63 mixed-parity cases. See [the recorded TSV](verification.tsv). A further 915 exact comparisons of the scalar generating function and the transfer matrix cover $1\le m\le15$, $0\le k\le60$ (for even $m$, the matrix identity only). The full matrix comparison is reproducible via `python3 verify.py --generating-function`; see [recorded results](verification-generating-function.tsv). Finite verification is separate from the proof.
 
-Both English and Chinese full PDFs were rebuilt from the matching TeX in this edition, including updated Section 6 references and Section 7 formal proof scope. Build the supplied [English TeX](paper-en.tex) or [Chinese TeX](paper-zh.tex) with XeLaTeX twice (Latin Modern, xeCJK and Noto Serif CJK SC for Chinese). / 完整中英文 PDF 已按对应 TeX 复编，包含第 6 节文献补充及第 7 节形式化范围；中文依赖 xeCJK 与 Noto Serif CJK SC。
+The two full PDF editions preserve the corresponding research paper's mathematical text and original pagination. The 2026-12-31 credit correction was checked by rendering both title and final contribution blocks, and extracting every page's text outside those blocks. The corrected source can be rebuilt from the [English TeX](en/paper-en.tex) or [Chinese TeX](zh/paper-zh.tex) with XeLaTeX twice (Latin Modern, xeCJK and Noto Serif CJK SC for Chinese). / 本次署名更正保留原有论文页数及数学正文，逐份实际渲染并核验首页及末尾贡献栏。按语言目录提供的 TeX 可供 XeLaTeX 复编。
 
 [短投稿稿 / Submission draft](../../submission/rectangle-matchings/)
 
@@ -28,4 +28,4 @@ Both English and Chinese full PDFs were rebuilt from the matching TeX in this ed
 
 [Historical coverage](LEANCOVERAGE.md) and earlier [stage 2](FORMAL-PROGRESS-2.md), [stage 3](FORMAL-PROGRESS-3.md), [stage 4](FORMAL-PROGRESS-4.md), [stage 5](FORMAL-PROGRESS-5.md) retain the intermediate proof states and formerly open gaps; the final map supersedes those status reports.
 
-**Contributions / 贡献说明：** John DI (research direction and organization / 研究方向与组织)，AI-assisted mathematical derivation and drafting / AI 辅助数学推导与稿件编制；项目各阶段使用 GPT-6 Astra、GPT-6.2 Astra、GPT-6.3 Astra，并经 Dot 复核。No specific model is assigned to this proof without traceable records. No external peer review is claimed.
+**Contributions / 贡献说明：** John DI (research direction and organization / 研究方向与组织)；GPT-6 Astra (AI mathematical derivation and drafting / AI 数学推导与撰写)；Dot (internal review / 内部复核)。No external peer review is claimed.

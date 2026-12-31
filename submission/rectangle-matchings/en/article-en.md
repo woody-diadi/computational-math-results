@@ -2,7 +2,7 @@
 title: "Extremal matchings on odd-by-even rectangles with one diagonal direction"
 ---
 
-**AI mathematical derivation and drafting: GPT-6 Astra**
+**GPT-6 Astra (AI mathematical derivation and drafting)**
 
 ## Abstract
 
@@ -55,4 +55,4 @@ The count is for labelled cells, not modulo board symmetries. Allowing the other
 
 ## Sources and verification
 
-The square model appears in Dawid Ryłko's OEIS A403080, <https://oeis.org/A403080>; the independent rectangle research source is preserved in the companion package. The latter includes a finite exact grid-frontier checker; finite computations are checks, not the proof above. The full arbitrary-size rectangular extremal theorem, including the matrix and scalar generating-function count, is independently kernel-checked in the companion Lean 4.19 project, on actual labelled matchings. No first-priority claim or peer-review claim is made. John DI: research direction and organization; AI-assisted mathematical derivation and drafting. The project used the GPT-6 Astra, GPT-6.2 Astra, and GPT-6.3 Astra model families over its stages, with Dot review. Model identity is not attributed to this specific proof without traceable records. No external peer review is claimed.
+The square model appears in Dawid Ryłko's OEIS A403080, <https://oeis.org/A403080>; the independent rectangle research source is preserved in the companion package. The latter includes a finite exact grid-frontier checker; finite computations are checks, not the proof above. The full arbitrary-size rectangular extremal theorem, including the matrix and scalar generating-function count, is independently kernel-checked in the companion Lean 4.19 project, on actual labelled matchings. No first-priority claim or peer-review claim is made. John DI: research direction and organization. GPT-6 Astra: AI mathematical derivation and drafting. Dot: internal review. No external peer review is claimed.
