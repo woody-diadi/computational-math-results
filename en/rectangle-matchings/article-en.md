@@ -1,7 +1,8 @@
 ---
 title: "Extremal matchings on odd-by-even rectangles with one diagonal direction"
-author: "John DI (research direction and organization)"
 ---
+
+**AI mathematical derivation and drafting: GPT-6 Astra**
 
 ## Abstract
 
