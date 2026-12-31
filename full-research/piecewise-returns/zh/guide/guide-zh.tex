@@ -1,0 +1,115 @@
+\documentclass[11pt,a4paper]{article}
+\usepackage{fontspec,amsmath,amssymb,amsthm,mathtools,booktabs}
+\usepackage[margin=25mm,headheight=15pt]{geometry}
+\usepackage{xcolor,fancyhdr}
+\definecolor{ink}{HTML}{143954}
+\definecolor{sea}{HTML}{026962}
+\usepackage[colorlinks=true,urlcolor=sea,linkcolor=ink,citecolor=sea]{hyperref}
+\setlength{\parindent}{0pt}
+\setlength{\parskip}{4pt plus 1pt}
+\setlength{\emergencystretch}{3em}
+\raggedbottom
+\allowdisplaybreaks[2]
+\newcommand{\Q}{\mathbb Q}
+\newcommand{\Z}{\mathbb Z}
+\newcommand{\C}{\mathbb C}
+\newcommand{\N}{\mathbb N}
+\newcommand{\A}{\mathbb A}
+\newcommand{\ord}{\operatorname{ord}}
+\pagestyle{fancy}\fancyhf{}
+\fancyfoot[C]{\small\thepage}
+\usepackage{xeCJK}
+\setCJKmainfont[ItalicFont={Noto Serif CJK SC},BoldItalicFont={Noto Serif CJK SC Bold}]{Noto Serif CJK SC}
+\setCJKsansfont{Noto Sans CJK SC}\setCJKmonofont{Noto Sans Mono CJK SC}
+\renewcommand{\proofname}{证明}\renewcommand{\refname}{参考文献}
+\renewcommand{\abstractname}{摘要}
+\newtheorem{theorem}{定理}
+\newtheorem{lemma}[theorem]{引理}
+\newtheorem{prop}[theorem]{命题}
+\newtheorem{corollary}[theorem]{推论}
+\fancyhead[L]{\small\sffamily\color{sea}入门手稿}
+\fancyhead[R]{\small\sffamily\color{ink}平方数返回}
+\hypersetup{pdftitle={一条直线怎样产生平方数返回}}
+\begin{document}
+{\LARGE\bfseries\color{ink}一条直线怎样产生平方数返回\par}
+\vspace{4pt}{\color{sea}\hrule}\nointerlineskip\vbox to0pt{\vskip 2pt\hbox{\small\color{ink} GPT-6.3 Astra（AI 数学推导与撰写）}\vss}\medskip
+\section{先算十个时刻}
+
+从 $(0,0)$ 出发。如果在竖直线 $x=0$ 上，就先把 $y$ 变号。无论刚才有没有变号，接着都把 $y$ 加到 $x$ 上，最后让 $y$ 增加一。
+
+这个操作可以倒着做。先将第二坐标减一，再从第一坐标减去刚恢复的第二坐标。如果现在第一坐标为零，再将第二坐标变号。每一步都能唯一地退回原位。
+
+\begin{center}
+\begin{tabular}{@{}lrrrrrrrrrr@{}}
+\toprule
+时刻 $n$ & 0&1&2&3&4&5&6&7&8&9\\
+\midrule
+$x$ &\textbf{0}&\textbf{0}&$-1$&$-1$&\textbf{0}&$-2$&$-3$&$-3$&$-2$&\textbf{0}\\
+$y$ &0&1&0&1&2&$-1$&0&1&2&3\\
+\bottomrule
+\end{tabular}
+\end{center}
+
+从 $(0,2)$ 出发，接下来横坐标的五次增量分别为 $-2,-1,0,1,2$。从 $(0,k)$ 出发，同样的增量表从 $-k$ 数到 $k$。整张表求和为零，任何非空且未到末尾的前段之和都为负。事实上，前 $j$ 步之和为
+\[
+ -k+(-k+1)+\cdots+(-k+j-1)=\frac{j(j-1-2k)}2 .
+\]
+故下一次回到直线时恰达 $(0,k+1)$，所用步数正好是 $2k+1$。把这些连续奇数逐个加起来，就得到了全部返回时刻 $0,1,4,9,\ldots$。
+
+\section{这解决了哪个问题}
+
+Xie 在\href{https://arxiv.org/pdf/2307.05885v2#page=27}{问题 9.9} 中问，复数域上按有限个可构造分片给出的代数规则，其轨道访问闭集的时刻是否总能写成有限条等差数列的并。这里仅有直线和补集两片，每片的规则都是仿射的。若有限条等差列的并是无限集，其中至少一条步长为正。但平方数间的间隔最终会超过这个步长。
+
+这条轨道还在平面内 Zariski 稠密，意思是没有非零多项式能在整条轨道上消失。固定一个整数 $y$，对所有充分大的 $k$，取 $j=k+y$，得到
+\[
+ 2x=y(y-1)-k(k+1).
+\]
+这些横坐标两两不同。如果一个多项式在整条轨道上消失，那么在每条这样的水平线上，作为横坐标的一元多项式，它都有无穷多个零点，只能恒等于零。纵坐标又有无穷多种取值，所以每个系数也必须恒等于零。
+
+变号规则改变了整条直线上除原点以外的取值。关于单个态射的通常猜想并不允许这种切换。
+
+\clearpage
+\section{把孤立的返回变成整段停留}
+
+保留平面上的运动，添加初值为零的第三坐标 $z$。在直线上给 $y$ 变号的同时，还将 $z$ 换成 $1-z$。在变号判断之后、给 $y$ 加一之前，用当时的 $y$ 计算乘子
+\[
+ r(y)=\frac{1-3y}{1+3y},
+\]
+再把 $z$ 乘以它。为使整个空间上的映射处处有定义且可逆，将 $y=\pm1/3$ 时的乘子另定为一。我们这条轨道的 $y$ 一直是整数，不会经过这些例外值。
+
+例如从时刻四开始走五步，五个乘子依次是
+\[
+ -\frac75,\quad -2,\quad 1,\quad -\frac12,\quad -\frac57.
+\]
+它们的积为一。每次在两个平方数之间行走时都一样，因为 $r(t)r(-t)=1$ 且 $r(0)=1$。因此在相邻的平方数时刻，$z$ 在零和一之间交替。在两次翻转之间，乘以非零数不会改变 $z$ 是否为零。
+
+\begin{center}
+\begin{tabular}{@{}lrrrrr@{}}
+\toprule
+时刻区间 & $1$ & $2$ 至 $4$ & $5$ 至 $9$ & $10$ 至 $16$ & $17$ 至 $25$\\
+\midrule
+长度 & 1 & 3 & 5 & 7 & 9\\
+是否全段 $z=0$ & 否 & 是 & 否 & 是 & 否\\
+\bottomrule
+\end{tabular}
+\end{center}
+
+两种回答都能持续任意长时间。由于有任意长的连续缺席，访问集合中不可能包含正步长的整条等差列。删去有限个单点，仍有任意长的整段访问。这就连弱形式也排除了。弱形式允许再加一个上 Banach 密度为零的集合，但这样的集合在所有足够长的区间中占比都必须足够小。
+
+\section{访问时刻与稠密性是两个问题}
+
+证明三维轨道稠密需要再走一步。固定整数高度 $y$，偶数段中第三坐标的非零读数为
+\[
+ Z(k)=\prod_{t=-k}^{y-1}r(t).
+\]
+将 $k$ 增加二，就多乘 $r(-k-1)r(-k-2)$。原来 $r$ 的零点 $1/3$ 与极点 $-1/3$ 无法靠整数平移重合。论文证明，这会阻止固定高度上 $x$ 与 $Z$ 之间出现多项式关系。
+
+现在把乘子改为 $(1-2y)/(1+2y)$，同样另行处理两个例外值。返回时刻完全不变，可这次零极点恰好相差一，乘积可以相消，轨道落在曲面
+\[
+ z\big((2y-1)^2(z^2-1)+8x\big)=0
+\]
+上。由此可见，只靠一份完整的访问时刻表，仍然无法判定轨道是否稠密。
+\paragraph{如何复核结果。} Lean 4.19.0 已核验短稿中的完整复平面平方回时定理，包括稠密性及泛点不返回。其余弱 DML、三维和乘子论证仍为书面证明。确切核验范围及复算方法见配套 \texttt{lean/README.md}。
+\par\smallskip\noindent\textbf{贡献与披露。} John DI：研究方向与组织。数学推导与稿件撰写由 AI 协助，Dot 协调核查和审阅。不宣称纯人工推导、外部同行评议或文献优先权。原创项目文稿采用 CC BY 4.0，第三方材料保留其原有许可。
+
+\end{document}

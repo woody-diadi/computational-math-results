@@ -1,0 +1,6 @@
+Plane, n = 0..10000: 101 visits. First ten: [0, 1, 4, 9, 16, 25, 36, 49, 64, 81]
+a = 1/3 zero hits through 10000: 5051 nonzero samples at |y| <= 3: 342
+a = 1/2 zero hits through 10000: 5051 nonzero samples at |y| <= 3: 342
+Selected divisor rows: [[1, 0, 1, 0, -1], [0, 1, 0, 0, 0], [0, 0, 0, 0, 0]]
+Least mismatches over 10001 times for periods 1..9: [4950, 4950, 4950, 4900, 4950, 4917, 4950, 4900, 4950]
+Two-point modification: checked prefixes through length 1001.

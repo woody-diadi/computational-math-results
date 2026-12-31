@@ -1,0 +1,17 @@
+# Source and scope audit · 文献与范围核查
+
+## The external question · 外部问题
+
+[Junyi Xie, *Around the dynamical Mordell–Lang conjecture*, arXiv:2307.05885v2](https://arxiv.org/abs/2307.05885v2), revised 27 July 2023. The [definition on pp. 26–27 and Question 9.9 on p. 27](https://arxiv.org/pdf/2307.05885v2#page=26) allow a finite constructible partition with a morphism on each piece and ask about DML over the complex numbers. The [opening definitions](https://arxiv.org/pdf/2307.05885v2#page=2) distinguish the visit set from the geometric formulation. Arithmetic progressions include singletons. In the present [Theorem 1](en/paper/paper-en.pdf) we verify both failures directly. In particular the line contains infinitely many orbit points, while the generic point of the line never returns to it.
+
+采用上述预印本的问题编号与定义。平面例子的两片都是局部闭集，每条规则都能延拓为整仿射自同构，正逆映射均满足分片条件。原文的例 9.8 是另一条分片线性规则。本文没有对该特定例子作断言。未能取得[同名书章](https://doi.org/10.1007/978-3-032-04048-0_3)的全文，故不对其问题编号、措辞或后附进展作判断。以问题编号、分片代数映射、可构造映射和 DML 等词检索的公开资料中，未定位到同一问题的先行解答。未收录的论文、书章和独立先例仍有可能存在，不主张优先权。
+
+## Comparisons · 相邻结果
+
+* [Xie, Theorem 3.2](https://arxiv.org/pdf/2307.05885v2#page=6) concerns a single endomorphism of the complex affine plane. [Theorem 5.2](https://arxiv.org/pdf/2307.05885v2#page=10) concerns rational maps and well-defined dense orbits. The old explicit bound in the separate uniform-returns study addresses Question 5.4 in that setting. None of these statements allows replacing a regular value on the line by a different value. The new two-point modification shows loss of uniformity even with the piecewise map fixed, a different assertion from varying rational maps.
+* [Bell, Ghioca and Tucker, *The dynamical Mordell–Lang problem for Noetherian spaces*, Theorem 1.4 and Corollary 1.5](https://personal.math.ubc.ca/~dghioca/papers/dml4.pdf#page=2) prove a union of progressions and a set of Banach density zero under continuity on a Noetherian space, with an application to rational maps. Their use of short gaps and intersections is relevant precedent. Here the inverse images on a curve are constructible, so an infinite one misses finitely many points. This gives the low-dimensional assertion without a Zariski-continuity hypothesis. The three-dimensional example rules out even approximation by an eventually periodic set up to natural density zero.
+* [Schneider, *Parameterized telescoping proves algebraic independence of sums*, §9, Theorems 9.1–9.2](https://arxiv.org/pdf/0808.2596#page=15) treats multiplicative telescoping and independence of product sequences. As in the factorial orbit calculations in the separate factorial-orbits study, a short polynomial relation can be shifted and reduced. The sequence independence test is established methodology. Here the extra steps are to identify the two parity classes in the product on the nonzero blocks, to prove density after the quadratic change of the time variable, and to parametrize the dependent coordinates for the matching dimension upper bound. No sparse-subsequence independence theorem is used. At fixed integral height it suffices to rule out a relation valid for **all** large even block indices.
+
+乘积移位商判据有明确先例，本文在这一应用中重证所需部分。多乘子判据计算的是轨道闭包维数，未声称给出其全部定义方程。形如 $(a-t)/(a+t)$ 的例子刻意对照了相同访问记录和不同轨道闭包。复代数几何论证无需跨素数专门化。
+
+This comparison is limited to the sources identified above. The book chapter could not be read in full. No claim of first priority or independent peer review is made.

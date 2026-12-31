@@ -56,11 +56,21 @@ Original manuscript date / 原研究稿日期: 2026-12-01.
 - **[完整研究 / Full research](full-research/quantum-cycle-revivals/)** · [中文 zh](full-research/quantum-cycle-revivals/zh/) · [English en](full-research/quantum-cycle-revivals/en/)
 - **[短投稿稿 / Submission draft](submission/quantum-cycle-revivals/)** · [中文 zh（Markdown）](submission/quantum-cycle-revivals/zh/) · [English en（PDF）](submission/quantum-cycle-revivals/en/)
 
+## Study 06 · Square returns for a piecewise affine bijection / 分片仿射双射的平方数返回
+
+A two-piece affine bijection of the complex plane has a Zariski-dense orbit whose visit times to a line are exactly the nonnegative squares. This gives a negative answer to the piecewise-algebraic formulation in [Xie, arXiv:2307.05885v2, Question 9.9](https://arxiv.org/pdf/2307.05885v2#page=27), not to the usual morphism version of dynamical Mordell–Lang. The short complex-plane theorem is fully machine-checked; the larger companion has written and partial formalized extensions. / 复平面双片仿射双射的反例，精确平方回时与稠密性；不反驳通常的态射版猜想。
+
+Public research-draft release / 研究稿公开日期: 2026-12-31.
+
+- **[完整研究 / Full research](full-research/piecewise-returns/)** · [中文 zh](full-research/piecewise-returns/zh/) · [English en](full-research/piecewise-returns/en/)
+- **[短投稿稿 / Submission draft](submission/piecewise-returns/)** · [中文 zh（Markdown）](submission/piecewise-returns/zh/) · [English en（PDF）](submission/piecewise-returns/en/)
+- [Lean proof map / 形式化范围](full-research/piecewise-returns/lean/README.md) · [Source and scope / 文献与范围](full-research/piecewise-returns/SOURCES.md)
+
 ## Contributions / 贡献说明
 
 **John DI** — research direction and project organization / 研究方向与组织。
 
-AI-assisted mathematical exploration, derivation, drafting and formal verification: the project has used GPT-6 Astra, GPT-6.2 Astra and GPT-6.3 Astra at different stages. Dot conducted internal review and verification coordination. For Studies 01–05, GPT-6 Astra is credited for mathematical derivation and drafting, as confirmed by the project organizer. We identify the model for other studies only with provenance. AI internal review is not external peer review.
+AI-assisted mathematical exploration, derivation, drafting and formal verification: the project has used GPT-6 Astra, GPT-6.2 Astra and GPT-6.3 Astra at different stages. Dot conducted internal review and verification coordination. For Studies 01–05, GPT-6 Astra is credited for mathematical derivation and drafting, as confirmed by the project organizer. Study 06 credits GPT-6.3 Astra for AI mathematical derivation and drafting, according to the project stage. We identify model credit for other studies only with provenance. AI internal review is not external peer review.
 
 ## License / 许可
 

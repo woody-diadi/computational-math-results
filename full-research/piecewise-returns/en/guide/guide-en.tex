@@ -1,0 +1,127 @@
+\documentclass[11pt,a4paper]{article}
+\usepackage{fontspec,amsmath,amssymb,amsthm,mathtools,booktabs}
+\usepackage[margin=25mm,headheight=15pt]{geometry}
+\usepackage{xcolor,fancyhdr}
+\definecolor{ink}{HTML}{143954}
+\definecolor{sea}{HTML}{026962}
+\usepackage[colorlinks=true,urlcolor=sea,linkcolor=ink,citecolor=sea]{hyperref}
+\setlength{\parindent}{0pt}
+\setlength{\parskip}{4pt plus 1pt}
+\setlength{\emergencystretch}{3em}
+\raggedbottom
+\allowdisplaybreaks[2]
+\newcommand{\Q}{\mathbb Q}
+\newcommand{\Z}{\mathbb Z}
+\newcommand{\C}{\mathbb C}
+\newcommand{\N}{\mathbb N}
+\newcommand{\A}{\mathbb A}
+\newcommand{\ord}{\operatorname{ord}}
+\pagestyle{fancy}\fancyhf{}
+\fancyfoot[C]{\small\thepage}
+\fancyhead[L]{\small\sffamily\color{sea}A first reading}
+\fancyhead[R]{\small\sffamily\color{ink}Square returns}
+\hypersetup{pdftitle={How a line produces square return times}}
+\begin{document}
+{\LARGE\bfseries\color{ink}How a line produces square return times\par}
+\vspace{4pt}{\color{sea}\hrule}\nointerlineskip\vbox to0pt{\vskip 2pt\hbox{\small\color{ink} GPT-6.3 Astra (AI mathematical derivation and drafting)}\vss}\medskip
+\section{Try the first ten steps}
+
+Start at $(0,0)$. If you are on the vertical line $x=0$, reverse the sign of $y$.
+Now, whether or not you reversed the sign, add $y$ to $x$ and then add one to $y$.
+Each move is reversible. To undo it, subtract one from the final $y$, subtract
+this recovered $y$ from $x$, then reverse the sign if the recovered $x$ is zero.
+
+\begin{center}
+\begin{tabular}{@{}lrrrrrrrrrr@{}}
+\toprule
+Time $n$ & 0&1&2&3&4&5&6&7&8&9\\
+\midrule
+$x$ &\textbf{0}&\textbf{0}&$-1$&$-1$&\textbf{0}&$-2$&$-3$&$-3$&$-2$&\textbf{0}\\
+$y$ &0&1&0&1&2&$-1$&0&1&2&3\\
+\bottomrule
+\end{tabular}
+\end{center}
+
+From $(0,2)$ the next five additions to $x$ are $-2,-1,0,1,2$. At $(0,k)$
+the same list runs from $-k$ to $k$. Its sum is zero and every nonempty
+proper prefix has negative sum. Indeed after $j$ steps that sum is
+\[
+ -k+(-k+1)+\cdots+(-k+j-1)=\frac{j(j-1-2k)}2 .
+\]
+The next visit is at $(0,k+1)$ after exactly $2k+1$ steps. Adding the
+successive odd numbers gives precisely the square times $0,1,4,9,\ldots$.
+
+\section{Why this answers an external question}
+In \href{https://arxiv.org/pdf/2307.05885v2#page=27}{Question 9.9}, Junyi Xie
+asks if a complex algebraic map specified separately on finitely many
+constructible pieces must have visits given by a finite union of arithmetic
+progressions. Here both rules are affine, on the line and its complement.
+If finitely many progressions cover the squares exactly, one must have
+positive step. The gaps between squares eventually exceed that step.
+
+The orbit is even Zariski dense, meaning that no nonzero polynomial vanishes on
+it. Fix an integer $y$ and take $j=k+y$ for each sufficiently large $k$. The
+resulting $x$ satisfy $2x=y(y-1)-k(k+1)$ and are all different. A polynomial
+vanishing at every orbit point must thus vanish identically on every such
+horizontal line, enough to force all of its coefficients to be zero.
+
+The sign reversal changes the map on the entire line except the origin.
+The usual conjecture for a single morphism does not allow this change.
+
+\clearpage
+\section{Turning isolated visits into long intervals}
+Keep the plane motion and add a third coordinate $z$, initially zero.
+During a sign reversal on the line, also replace $z$ by $1-z$. Between the
+sign test and the addition of one to $y$, multiply $z$ by
+\[
+ r(y)=\frac{1-3y}{1+3y}.
+\]
+At $y=\pm1/3$ use multiplier one to make the map everywhere defined and
+reversible. The orbit itself always has integral $y$.
+
+For the five steps beginning at time four, the successive multipliers are
+\[
+ -\frac75,\quad -2,\quad 1,\quad -\frac12,\quad -\frac57.
+\]
+Their product is one. The same happens on each trip since $r(t)r(-t)=1$
+and $r(0)=1$. At the square times $z$ therefore alternates between zero
+and one. Between them no multiplication can turn a nonzero value into zero.
+
+\begin{center}
+\begin{tabular}{@{}lrrrrr@{}}
+\toprule
+Time interval & $1$ & $2$--$4$ & $5$--$9$ & $10$--$16$ & $17$--$25$\\
+\midrule
+Length & 1 & 3 & 5 & 7 & 9\\
+$z=0$ throughout & no & yes & no & yes & no\\
+\bottomrule
+\end{tabular}
+\end{center}
+
+Both answers now persist for arbitrarily long intervals. A positive-step
+progression cannot be wholly contained in the yes times because of the long
+no intervals. Removing finitely many individual times still leaves arbitrarily
+long yes intervals. This defeats even the weak conclusion permitting a
+remainder of upper Banach density zero, which must occupy a vanishing fraction
+of every sufficiently long interval.
+
+\section{The difference between visits and density}
+
+The three-dimensional density claim takes another argument. On a fixed
+integer horizontal slice $y$, the nonzero coordinate in the even blocks is
+$Z(k)=\prod_{t=-k}^{y-1}r(t)$. Increasing $k$ by two multiplies it by
+$r(-k-1)r(-k-2)$. The zero at $1/3$ and pole at $-1/3$ of $r$ cannot meet
+by integer translation. The paper proves that this prevents any polynomial
+relation between $x$ and $Z$ on that slice.
+
+Change the multiplier to $(1-2y)/(1+2y)$ and adjust the two exceptional values
+as before. All visit times stay unchanged. Now the zero and pole differ by one.
+Products telescope, and the orbit lies on the surface
+\[
+ z\big((2y-1)^2(z^2-1)+8x\big)=0.
+\]
+Thus even an exact visit record alone cannot certify density.
+\paragraph{How to check the result.} Lean 4.19.0 verifies the complete complex-plane square-return theorem of the short paper, including density and generic nonreturn. The other weak DML, three-dimensional and multiplier arguments remain written proofs. The exact proof scope and replay instructions are in the companion \texttt{lean/README.md}.
+\par\smallskip\noindent\textbf{Contribution and disclosure.} John DI: research direction and organization. AI-assisted mathematical derivations and drafting; Dot coordinated the proof checks and review. Neither this draft nor the machine proof is a claim of human-only derivation, external peer review, or priority. Original project prose: CC BY 4.0; third-party material retains its own terms.
+
+\end{document}

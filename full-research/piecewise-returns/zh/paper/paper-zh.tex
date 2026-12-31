@@ -1,0 +1,215 @@
+\documentclass[11pt,a4paper]{article}
+\usepackage{fontspec,amsmath,amssymb,amsthm,mathtools,booktabs}
+\usepackage[margin=25mm,headheight=15pt]{geometry}
+\usepackage{xcolor,fancyhdr}
+\definecolor{ink}{HTML}{143954}
+\definecolor{sea}{HTML}{026962}
+\usepackage[colorlinks=true,urlcolor=sea,linkcolor=ink,citecolor=sea]{hyperref}
+\setlength{\parindent}{0pt}
+\setlength{\parskip}{4pt plus 1pt}
+\setlength{\emergencystretch}{3em}
+\raggedbottom
+\allowdisplaybreaks[2]
+\newcommand{\Q}{\mathbb Q}
+\newcommand{\Z}{\mathbb Z}
+\newcommand{\C}{\mathbb C}
+\newcommand{\N}{\mathbb N}
+\newcommand{\A}{\mathbb A}
+\newcommand{\ord}{\operatorname{ord}}
+\pagestyle{fancy}\fancyhf{}
+\fancyfoot[C]{\small\thepage}
+\usepackage{xeCJK}
+\setCJKmainfont[ItalicFont={Noto Serif CJK SC},BoldItalicFont={Noto Serif CJK SC Bold}]{Noto Serif CJK SC}
+\setCJKsansfont{Noto Sans CJK SC}\setCJKmonofont{Noto Sans Mono CJK SC}
+\renewcommand{\proofname}{证明}\renewcommand{\refname}{参考文献}
+\renewcommand{\abstractname}{摘要}
+\newtheorem{theorem}{定理}
+\newtheorem{lemma}[theorem]{引理}
+\newtheorem{prop}[theorem]{命题}
+\newtheorem{corollary}[theorem]{推论}
+\fancyhead[L]{\small\sffamily\color{sea}算术动力系统}
+\fancyhead[R]{\small\sffamily\color{ink}分片代数映射的返回集}
+\hypersetup{pdftitle={分片仿射双射的平方数返回}}
+\begin{document}
+{\color{ink}\LARGE\bfseries 分片仿射双射的平方数返回\par}
+{\large\color{sea}动力 Mordell--Lang 问题及其弱形式\par}
+\vspace{4pt}{\color{sea}\hrule}\nointerlineskip\vbox to0pt{\vskip 2pt\hbox{\small\color{ink} GPT-6.3 Astra（AI 数学推导与撰写）}\vss}\medskip
+\begin{abstract}
+复仿射平面上有一个由两条整仿射规则给出的双射，其一条稠密轨道恰在平方数时刻命中一条直线。这给出 Xie 问题 9.9 的否定答案。对不可约曲线目标，返回集必最终周期，或相邻返回的间隔趋于无穷。升到三维后，可以构造有理数域上定义的可逆分片代数映射，使一条稠密轨道对某平面的命中记录与任何最终周期记录都渐近地恰有一半不同。对任意多个有理函数乘子的提升，按整数平移类累加零极点阶数即可算出轨道闭包的维数。
+\end{abstract}
+
+\section{两条仿射规则}
+
+约定 $\N=\{0,1,\ldots\}$，基域为 $\C$。对自映射 $f$ 记
+$H_f(p,V)=\{n\in\N:f^n(p)\in V\}$。动力 Mordell--Lang 性质（DML）要求对每个点 $p$ 和每个 Zariski 闭集 $V$，返回集均为有限个等差数列 $a+d\N$ 的并，允许 $d=0$。这等价于成员资格最终周期。一个方向取正步长的最小公倍数，反向在每个命中的剩余类中取一段无穷尾列，再补有限个初始单点。
+
+Xie 在文献 \cite[第 26--27 页，问题 9.9]{X} 中问，复数域上在有限个可构造分片上分别由态射给出的自映射是否具有 DML 性质。可将各片细分成局部闭集。下面只用一条直线及其补集。
+
+\begin{theorem}\label{plane}
+令 $T(x,y)=(x+y,y+1)$。映射 $S$ 在直线 $L=\{x=0\}$ 上将 $y$ 变号，在其余点取恒等。则 $F=T\circ S$ 为双射，逆映射也分片仿射，且
+\[
+ H_F((0,0),L)=\{k^2:k\in\N\}.
+\]
+该轨道在 $\A^2$ 中 Zariski 稠密，与 $L$ 的交在 $L$ 中稠密，而任意正次迭代都不会把 $L$ 的泛点送回 $L$。
+\end{theorem}
+\begin{proof}
+由 $S^2=1$ 得 $F^{-1}=S\circ T^{-1}$。在直线上采用的规则可延拓为平面上的 $T\circ(-I_2)$，两条规则延拓后都是行列式为一的整仿射自同构。
+
+从 $(0,k)$ 出发，先反射到 $(0,-k)$，连续应用 $j$ 次 $T$ 后到达
+\begin{equation}\label{step}
+ (x,y)=\left(\frac{j(j-1-2k)}2,\ j-k\right).
+\end{equation}
+在 $1\le j\le 2k$ 时横坐标为负，中途不会再次反射。到 $j=2k+1$ 时恰达 $(0,k+1)$。由 $(k+1)^2-k^2=2k+1$ 归纳即得所述返回集。间隔趋于无穷，而有限个等差数列的并若为无限集，其尾段间隔必有界。
+
+固定任意整数 $y$。当 $k$ 足够大时，可在式 \eqref{step} 中取 $j=k+y$，得互异的横坐标
+\begin{equation}\label{slice}
+ 2x=y(y-1)-k(k+1).
+\end{equation}
+在轨道上消失的多项式因此在每条整数高度的水平线上恒为零，故只能是零多项式。各点 $(0,k)$ 在 $L$ 中稠密。若从 $(0,t)$ 出发，$t$ 为不定元，则对每个正整数 $j$，横坐标 $j(j-1-2t)/2$ 都非零。最后一项由此直接得到，无须预设分片映射的几何形式与时间形式等价。
+\end{proof}
+
+不可约曲线上的真闭集是有限集。轨道一旦重复就最终周期，若无重复则只能有限次命中有限集。因此在不可约簇中，二维是反例的最小环境维数。由 \cite[定理 3.2]{X}，$\A^2$ 上仅用一片也不够。定理 \ref{plane} 的稠密开片决定的有理映射是 $T$，它在 $L$ 上的正则延拓与分片规则不同。
+
+\section{曲线目标与统一性}
+
+对 $E\subseteq\N$ 记上 Banach 密度为
+\[
+ d^*(E)=\limsup_{N\to\infty}\sup_{b\in\N}
+ \frac{\#(E\cap[b,b+N))}{N}.
+\]
+弱 DML 允许在有限个等差数列的并外，再加一个 $d^*(E)=0$ 的集合 $E$。
+Bell、Ghioca 与 Tucker \cite[定理 1.4 与推论 1.5]{BGT} 对 Noether 空间上的连续自映射及有理映射处处有定义的轨道证明了相应结论。仅有可构造拓扑下的连续性不足以应用该结果。低维目标仍有如下结论。
+
+\begin{theorem}\label{curve}
+任意分片代数自映射对不可约曲线的返回集最终周期，或相邻返回间隔趋于无穷。对维数至多一的闭目标，弱 DML 恒成立。若轨道在维数至少二的不可约簇内稠密，则对所有这些目标的返回集均有上 Banach 密度零。
+\end{theorem}
+\begin{proof}
+可假定轨道无重复。设 $C$ 为不可约曲线，$h\ge1$。集合
+\[
+ D_h=C\cap(f^h)^{-1}(C)
+\]
+是可构造集，因为可构造集在每片的逆像仍可构造，迭代后这一点保持。若有无穷多次命中在 $h$ 步后再次命中，则 $D_h$ 是无限集，因而在 $C$ 中余有限，理由是曲线上真闭集都有限。过了访问 $C\setminus D_h$ 的最后时刻，每次命中都迫使 $h$ 步后再次命中。模 $h$ 的每个类上，成员资格最终恒定。
+
+若不存在这样的 $h$，则每个固定 $M$ 下，间隔不超过 $M$ 的相邻命中对只有有限个。排除这些初始对之后，任意长 $N$ 的区间至多有 $1+N/M$ 次命中。删去的有限前缀贡献一致为 $o(N)$，令 $M$ 增大便有 $d^*=0$。取有限并并计入单点分量，即得第二项。
+
+若存在步长 $h>0$ 的整条命中等差列，轨道尾段都在 $\bigcup_{i=0}^{h-1}f^i(C)$ 中。将迭代分为有限个在局部闭集上给出的态射，知每个像的闭包维数至多一。即便加上有限前缀，也不可能在题设的环境簇中稠密。
+\end{proof}
+
+\begin{prop}\label{uniform}
+即使固定 $\A^2$ 上的分片仿射双射，对稠密轨道的零密度结论也未必能对起点一致成立。
+\end{prop}
+\begin{proof}
+令 $S_0$ 仅交换 $(0,0)$ 与 $(0,1)$，其余点不动。取 $T_0(x,y)=(x+1,2y)$，$F_0=T_0\circ S_0$。从 $(-M,0)$，$M\in\N$ 出发，最初 $M+1$ 个时刻连续在 $y=0$ 上，随后依次为 $(j,2^j)$，$j\ge1$。若非零多项式在这个尾段消失，按第二变量的最高次 $d$ 除以 $2^{dj}$，会得出其非零首项系数多项式在整数 $j$ 处趋于零，矛盾。
+\end{proof}
+因此逐轨道结论与 \cite[定理 5.2]{X} 对有理映射的一致结论有别。
+
+\section{交替出现的整段命中与整段缺席}
+
+固定 $m\ge1$，取在所有整数处正则非零的 $r_i\in\C(t)^\times$ 满足
+\begin{equation}\label{input}
+ r_i(0)=1,\qquad r_i(t)r_i(-t)=1\qquad(1\le i\le m).
+\end{equation}
+将每个 $r_i$ 在有限零点和极点的取值另定为 $1$，得到 $\rho_i$。这个约定关于取负对称。对 $\A^{m+2}$ 的坐标 $(x,y,z)$，其中 $z=(z_1,\ldots,z_m)$，置
+\[
+ \begin{split}
+ S_m(x,y,z)&=
+ \begin{cases}(0,-y,\mathbf 1-z)&x=0,\\(x,y,z)&x\ne0,\end{cases}\\
+ T_r(x,y,z)&=(x+y,y+1,(\rho_i(y)z_i)_i),\qquad F_r=T_r\circ S_m .
+ \end{split}
+\]
+这三个映射都是分片代数双射。$S_m$ 是对合。求 $T_r^{-1}$ 时先将第二坐标减一恢复 $y$，再令第一坐标减去这个 $y$，并将各纤维坐标除以 $\rho_i(y)$。从原点出发，记访问 $z_1=0$ 的时刻集合为 $H$。
+
+\begin{theorem}\label{weak}
+全部纤维坐标同时消失，消失时刻恰为
+\[
+ H=\{0\}\ \cup\!
+ \bigcup_{\substack{k\ge1\\ k\text{ 为奇数}}}\bigl((k^2,(k+1)^2]\cap\N\bigr).
+\]
+$H$ 与其补集都包含任意长的区间。任取最终周期集 $P\subseteq\N$，有
+\begin{equation}\label{sym}
+ \#\bigl((H\mathbin{\triangle}P)\cap[0,N)\bigr)
+ =\tfrac12 N+O_P(\sqrt N).
+\end{equation}
+特别地，弱 DML 失效。
+\end{theorem}
+\begin{proof}
+投影正是定理 \ref{plane} 中的平面系统。记 $z_i(n)$ 为时刻 $n$ 的纤维坐标。对第 $k$ 段的 $k^2+j$，$1\le j\le2k+1$，由起始反射得
+\begin{equation}\label{prod}
+ z_i(k^2+j)=(1-z_i(k^2))\prod_{t=-k}^{j-k-1}r_i(t).
+\end{equation}
+由式 \eqref{input}，整段的乘积为一，相邻平方数时刻的坐标值彼此翻转。任何部分乘积都非零，故得到上面的整段描述。
+
+有限次修改 $P$ 只贡献 $O_P(1)$。可假定 $P$ 以 $d$ 为周期，密度为 $\delta$。在长 $L$ 的一段内，记录不同的次数在偶数段为 $\delta L+O(d)$，在奇数段为 $(1-\delta)L+O(d)$。相邻段长相差二，每对段的不同次数等于总长的一半加 $O(d)$。段对总数为 $O(\sqrt N)$，末尾未配对部分也只贡献 $O(\sqrt N)$。这就证明了式 \eqref{sym}。取 $P$ 为空集得密度 $1/2$。即使允许误差集有自然密度零，也不能用有限条等差列表示 $H$。
+\end{proof}
+
+\section{由零极点计算闭包维数}
+
+对 $\alpha\in\C/\Z$ 取有限支撑整列
+\[
+ v_i(\alpha)=\sum_{a\in\alpha}\ord_a(r_i),\qquad
+ b=\dim_\Q\operatorname{span}_{\Q}\{v_1,\ldots,v_m\}.
+\]
+零点的阶数取正号。序列乘积与有理移位商有经典的差分代数判据，见 \cite[定理 9.1--9.2]{S}。下面给出偶数段的消元与闭包维数的完整证明。
+
+\begin{theorem}\label{dimension}
+原点在 $F_r$ 下的轨道的 Zariski 闭包维数为 $2+b$。特别地，轨道稠密当且仅当这些列在 $\Q$ 上线性无关。
+\end{theorem}
+\begin{proof}
+选取一组基列，下标集为 $I\subseteq\{1,\ldots,m\}$。先投影到 $x,y,(z_i)_{i\in I}$。固定任意整数 $y$，对充分大的偶数 $k$，在式 \eqref{prod} 中取 $j=k+y$，则
+\[
+ Z_i(k)=\prod_{t=-k}^{y-1}r_i(t),\qquad
+ \frac{Z_i(k+2)}{Z_i(k)}=R_i(k)=r_i(-k-1)r_i(-k-2).
+\]
+任取 $u\in\C$。$R_i$ 在 $u+2\Z$ 上的阶数之和恰为 $v_i(-u-1+\Z)$，因为两个因子各遍历该整数平移类的一种奇偶位置。
+
+这些 $Z_i$ 间不存在对所有充分大偶数 $k$ 有效的 $\C(k)$ 系数非零多项式关系。否则取支撑最小的关系 $\sum_\nu c_\nu(k)Z(k)^\nu=0$。因各项 $Z_i(k)$ 非零，至少有两项。将 $k$ 平移二，同一批单项式的系数变成 $c_\nu(k+2)R(k)^\nu$。消去一项会得到更短关系，除非两组系数在 $\C(k)$ 上成比例。故对两个不同的指数向量 $\mu,\nu$，必有
+\[
+ C(k+2)/C(k)=R(k)^{\nu-\mu},\qquad C=c_\mu/c_\nu.
+\]
+左边在每个 $u+2\Z$ 上的阶数之和相消为零。右边便给出基列的非平凡线性关系，矛盾。
+
+固定 $y$ 时，式 \eqref{slice} 将 $x$ 换成 $k$ 的非常数多项式，代入映射为单射。因此在上述投影上消失的多项式在每个整数高度的切片上恒为零，故恒为零。这给出下界 $2+b$，也涵盖 $I$ 为空的情形。
+
+为证上界，对每个 $i\notin I$ 取整数 $d_i>0$ 和 $e_{ih}$，使 $d_i v_i=\sum_{h\in I}e_{ih}v_h$。有理函数 $B_i=r_i^{d_i}\prod_{h\in I}r_h^{-e_{ih}}$ 在每个整数平移类上总阶数为零，故有
+\begin{equation}\label{factor}
+ B_i(t)=c_i\,G_i(t+1)/G_i(t),\qquad c_i\in\{1,-1\},
+\end{equation}
+其中 $G_i$ 为有理函数，在每个整数处正则非零。事实上，在每个有零极点的类上规定 $\ord_{a+n}G_i=\sum_{\ell<n}\ord_{a+\ell}B_i$。这些阶数只有有限项非零，可用一次因子幂的乘积实现。式 \eqref{factor} 中的商因此具有所需的全部有限阶数，所差的常数再由 $B_i(t)B_i(-t)=1$ 令 $t$ 趋于无穷，得到 $\pm1$。
+
+在非零段中，从 $-k$ 到 $y-1$ 连乘式 \eqref{factor} 并平方得到
+\[
+ z_i^{2d_i}=\left(\frac{G_i(y)}{G_i(-k)}\right)^2
+                 \prod_{h\in I}z_h^{2e_{ih}} .
+\]
+取参数空间 $(k,y,(z_h)_{h\in I})$ 中基坐标及上述各有理因子均有定义且非零的开集。由这些首一方程添入其余 $z_i$ 形成有限映射，因为每个新增变量的幂都可降到 $2d_i$ 次以下。等价地，每个不可约分量上新增坐标都在参数生成的域上代数。用式 \eqref{slice} 给出 $x$ 并保留 $y,z$，所得像的闭包维数至多 $2+b$，且包含所有非零段。零段与起点在二维的 $z=\mathbf0$ 上，故上界成立。
+\end{proof}
+
+\begin{corollary}
+当 $m=1$ 且 $r(t)=(a-t)/(a+t)$，$a\in\Q\setminus\Z$ 时，轨道稠密当且仅当 $2a\notin\Z$。特别地，$a=1/3$ 给出 $\A^3$ 上在 $\Q$ 中定义的稠密弱 DML 反例。
+\end{corollary}
+\begin{proof}
+零点和极点在不同整数平移类中，恰好等价于二者之差 $2a$ 非整数。作为对照，$a=1/2$ 时直接相消，非零段有 $z=(-1)^j(-2k-1)/(2y-1)$，因而整条轨道满足
+\[
+ z\bigl((2y-1)^2(z^2-1)+8x\bigr)=0 .
+\]
+两个例子的访问时刻仍然相同。
+\end{proof}
+
+由定理 \ref{curve}，在不可约簇上，三维环境与二维闭目标都是弱 DML 反例所需的最小维数。这里所有反例都用到了可构造分片上的规则切换，通常的态射猜想仍保留。
+\paragraph{验证范围。} 短稿中的完整复平面平方回时定理（包括双片仿射双射、精确平方数返回时刻、轨道及直线交点的 Zariski 稠密性、有理函数域上的泛点不返回）均已由 Lean 4.19.0 内核核验。配套的 \texttt{lean/README.md} 列出对应定理及复算方法。本文其余的弱 DML、高维和有理乘子研究仍为书面证明，未宣称全文或这些拓展已完整形式化；亦不宣称独立优先权或已通过同行评审。
+
+\par\smallskip\noindent\textbf{贡献与披露。} John DI：研究方向与组织。数学推导与稿件撰写由 AI 协助，Dot 协调核查和审阅。不宣称纯人工推导、外部同行评议或文献优先权。原创项目文稿采用 CC BY 4.0，第三方材料保留其原有许可。
+
+\begin{thebibliography}{9}
+\bibitem{BGT} J.~P. Bell, D. Ghioca and T.~J. Tucker,
+\href{https://personal.math.ubc.ca/~dghioca/papers/dml4.pdf}{The dynamical
+Mordell--Lang problem for Noetherian spaces}, Theorem 1.4 and Corollary 1.5.
+\bibitem{S} C. Schneider,
+\href{https://arxiv.org/abs/0808.2596}{Parameterized telescoping proves
+algebraic independence of sums}, arXiv:0808.2596, \S9.
+\bibitem{X} J. Xie,
+\href{https://arxiv.org/abs/2307.05885v2}{Around the dynamical Mordell--Lang
+conjecture}, arXiv:2307.05885v2, Theorems 3.2 and 5.2,
+\S9.2, Question 9.9.
+\end{thebibliography}
+\end{document}

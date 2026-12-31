@@ -1,0 +1,346 @@
+\documentclass[11pt,a4paper]{article}
+\usepackage[T1]{fontenc}
+\usepackage{lmodern,amsmath,amssymb,amsthm,booktabs,microtype}
+\usepackage[margin=26mm,headheight=15pt]{geometry}
+\usepackage{fancyhdr,xcolor,hyperref}
+\definecolor{ink}{HTML}{143954}
+\definecolor{sea}{HTML}{026962}
+\hypersetup{colorlinks=true,urlcolor=sea,citecolor=sea,linkcolor=ink,
+pdftitle={Square returns for a piecewise affine bijection}}
+\pagestyle{fancy}\fancyhf{}
+\fancyhead[L]{\small\sffamily\color{sea}Arithmetic dynamics}
+\fancyhead[R]{\small\sffamily\color{ink}Piecewise algebraic returns}
+\fancyfoot[C]{\small\thepage}
+\setlength{\parindent}{0pt}
+\setlength{\parskip}{4pt plus 1pt}
+\setlength{\emergencystretch}{2em}
+\raggedbottom
+\newtheorem{theorem}{Theorem}
+\newtheorem{lemma}[theorem]{Lemma}
+\newtheorem{prop}[theorem]{Proposition}
+\newtheorem{corollary}[theorem]{Corollary}
+\newcommand{\Q}{\mathbb Q}
+\newcommand{\Z}{\mathbb Z}
+\newcommand{\C}{\mathbb C}
+\newcommand{\N}{\mathbb N}
+\newcommand{\A}{\mathbb A}
+\newcommand{\ord}{\operatorname{ord}}
+\newcommand{\cl}{\overline}
+\begin{document}
+{\LARGE\bfseries\color{ink}Square returns for a piecewise affine bijection\par}
+{\large\color{sea}The dynamical Mordell--Lang question and its weak form\par}
+\vspace{4pt}{\color{sea}\hrule}\nointerlineskip\vbox to0pt{\vskip 2pt\hbox{\small\color{ink} GPT-6.3 Astra (AI mathematical derivation and drafting)}\vss}\medskip
+\begin{abstract}
+A bijection of the complex affine plane given by two integral affine rules
+has a dense orbit meeting a line exactly at square times. This gives a
+negative answer to Xie's Question 9.9. For curve targets we prove a
+dichotomy between eventual periodicity and gaps tending to infinity.
+In dimension three an invertible piecewise algebraic map over the rationals
+has a dense orbit whose visits to a plane differ from every eventually
+periodic set on half of the indices, asymptotically. For lifts by any
+number of rational multipliers we compute the dimension of the orbit
+closure by adding zero and pole orders modulo integer translation.
+\end{abstract}
+
+\section{Two affine rules}
+
+Write $\N=\{0,1,\ldots\}$ and work over $\C$. For a self-map $f$ put
+$H_f(p,V)=\{n\in\N:f^n(p)\in V\}$. The dynamical Mordell--Lang property
+(DML) asks that for every point $p$ and Zariski closed $V$ this be a
+finite union of arithmetic progressions $a+d\N$, allowing $d=0$.
+Equivalently, membership is eventually periodic. Indeed, take the least
+common multiple of the positive steps, or conversely take one tail of a
+progression per occupied residue class and add the initial singletons.
+
+Xie \cite[pp.~26--27, Question 9.9]{X} asks whether DML holds for a
+self-map over $\C$ given by morphisms on a finite constructible
+partition. One may refine the pieces to locally closed sets. Our first
+example uses just a line and its complement.
+
+\begin{theorem}\label{plane}
+Let $T(x,y)=(x+y,y+1)$, and let $S$ negate $y$ on $L=\{x=0\}$ and
+fix all other points. Then $F=T\circ S$ is a bijection with piecewise
+affine inverse, and
+\[
+ H_F((0,0),L)=\{k^2:k\in\N\}.
+\]
+The orbit is Zariski dense in $\A^2$. Its intersection with $L$ is dense
+in $L$, yet no positive iterate sends the generic point of $L$ back to $L$.
+\end{theorem}
+\begin{proof}
+We have $S^2=1$ and $F^{-1}=S\circ T^{-1}$. The exceptional rule for $F$
+extends to $T\circ(-I_2)$ on the plane. Both extended rules are integral
+affine automorphisms with determinant one.
+
+Starting from $(0,k)$ we first reflect to $(0,-k)$. After $j$ applications
+of $T$ the point is
+\begin{equation}\label{step}
+ (x,y)=\left(\frac{j(j-1-2k)}2,\ j-k\right).
+\end{equation}
+For $1\le j\le 2k$ the first coordinate is negative. Hence no intervening
+reflection occurs. At $j=2k+1$ we arrive at $(0,k+1)$. Induction using
+$(k+1)^2-k^2=2k+1$ proves the formula for the return set. Its gaps grow
+without bound, whereas a finite union of progressions with at least one
+positive step has bounded gaps on a tail.
+
+Fix an integer $y$. For all large $k$ we may take $j=k+y$ in
+\eqref{step}. The resulting values
+\begin{equation}\label{slice}
+ 2x=y(y-1)-k(k+1)
+\end{equation}
+are distinct. A polynomial vanishing on the orbit thus vanishes on each
+horizontal line of integral height, and hence identically. The points
+$(0,k)$ are dense on $L$. Starting at $(0,t)$ for an indeterminate $t$,
+the first coordinate $j(j-1-2t)/2$ never vanishes for a positive integer
+$j$. This proves the last assertion directly, without invoking any
+equivalence between geometric and time formulations for piecewise maps.
+\end{proof}
+
+On an irreducible curve every proper closed set is finite. A repeated
+orbit point forces eventual periodicity, and an injective orbit meets
+a finite set only finitely often. Thus ambient dimension two is minimal
+among irreducible varieties. One piece cannot suffice on $\A^2$ by
+\cite[Theorem 3.2]{X}. The rational map determined by the dense open
+piece in Theorem~\ref{plane} is $T$. Its continuation across $L$ uses
+a different rule from $F$.
+
+\section{Which weak forms persist?}
+
+For $E\subseteq\N$ write
+\[
+ d^*(E)=\limsup_{N\to\infty}\sup_{b\in\N}
+ \frac{\#(E\cap[b,b+N))}{N}.
+\]
+Weak DML allows the union of finitely many progressions and a set $E$
+with $d^*(E)=0$. Bell, Ghioca and Tucker \cite[Theorem 1.4 and
+Corollary 1.5]{BGT} proved it for continuous maps on Noetherian spaces
+and for well-defined orbits of rational maps. Constructible continuity
+alone does not supply their hypotheses. We first give a positive result
+for low-dimensional targets.
+
+\begin{theorem}\label{curve}
+For any piecewise algebraic self-map, the visits to an irreducible
+curve are eventually periodic or their successive gaps tend to infinity.
+Weak DML holds for all closed targets of dimension at most one.
+For a dense orbit on an irreducible variety of dimension at least two,
+all such targets have upper Banach density of visits zero.
+\end{theorem}
+\begin{proof}
+We may assume the orbit is injective. For an irreducible curve $C$ and
+$h\ge1$ the set
+\[
+ D_h=C\cap(f^h)^{-1}(C)
+\]
+is constructible. Inverse images of constructible sets are constructible
+on each piece, so this follows by iteration. If infinitely many visits
+are paired with another visit $h$ steps later, $D_h$ is infinite. It is
+then cofinite in $C$, since proper closed subsets of $C$ are finite.
+After the last visit to $C\setminus D_h$, each visit forces a visit $h$
+steps later. In each class modulo $h$, membership is therefore eventually
+constant.
+
+If no such $h$ exists, for each $M$ only finitely many consecutive pairs
+are separated by at most $M$. After these pairs, any interval of length
+$N$ has at most $1+N/M$ visits. The discarded finite prefix contributes
+$o(N)$ uniformly in the initial point of the interval. Letting $M$ grow
+gives $d^*=0$. Finite unions and point components give the second assertion.
+
+An infinite progression of visits to $C$ would put the orbit tail
+inside $\bigcup_{i=0}^{h-1}f^i(C)$ for its step $h>0$. The closure of
+each image has dimension at most one, by decomposing the iterates into
+finitely many morphisms on locally closed pieces. This precludes density
+in the stated ambient variety, even after adding the finite prefix.
+\end{proof}
+
+\begin{prop}\label{uniform}
+For fixed piecewise affine bijections of $\A^2$, the zero-density
+conclusion need not be uniform over dense orbits.
+\end{prop}
+\begin{proof}
+Let $S_0$ swap $(0,0)$ and $(0,1)$ and fix their complement. Set
+$F_0(x,y)=T_0(S_0(x,y))$ where $T_0(x,y)=(x+1,2y)$. From $(-M,0)$,
+$M\in\N$, we stay on $y=0$ for $M+1$ consecutive times, then visit
+$(j,2^j)$ for $j\ge1$. A polynomial vanishing on this tail must be zero.
+Otherwise, after division by the highest exponential $2^{dj}$ its nonzero leading
+coefficient polynomial in $j$ would tend to zero.
+\end{proof}
+This distinguishes the pointwise assertion from the uniform statement
+for rational maps in \cite[Theorem 5.2]{X}.
+
+\section{A family with long visits and long absences}
+
+Fix $m\ge1$ and $r_i\in\C(t)^\times$ regular and nonzero at all integers
+with
+\begin{equation}\label{input}
+ r_i(0)=1,\qquad r_i(t)r_i(-t)=1\qquad(1\le i\le m).
+\end{equation}
+Write $\rho_i$ for $r_i$ with the value $1$ assigned at each zero and pole.
+This prescription is symmetric under negation. On $\A^{m+2}$ with
+coordinates $(x,y,z)$, $z=(z_1,\ldots,z_m)$, define
+\[
+ \begin{split}
+ S_m(x,y,z)&=
+ \begin{cases}(0,-y,\mathbf 1-z)&x=0,\\(x,y,z)&x\ne0,\end{cases}\\
+ T_r(x,y,z)&=(x+y,y+1,(\rho_i(y)z_i)_i),\qquad F_r=T_r\circ S_m .
+ \end{split}
+\]
+These are piecewise algebraic bijections. Indeed $S_m$ is an involution,
+and $T_r^{-1}$ first recovers $y$ by subtracting one, then subtracts that
+$y$ from the first coordinate and divides by each $\rho_i(y)$. We start
+at the origin and take $H$ to be the visits to $z_1=0$.
+
+\begin{theorem}\label{weak}
+All fibre coordinates vanish simultaneously, exactly at times
+\[
+ H=\{0\}\ \cup\!
+ \bigcup_{k\ge1,\ k\ {\rm odd}}\bigl((k^2,(k+1)^2]\cap\N\bigr).
+\]
+Both $H$ and its complement contain arbitrarily long intervals.
+For every eventually periodic $P\subseteq\N$ one has
+\begin{equation}\label{sym}
+ \#\bigl((H\mathbin{\triangle}P)\cap[0,N)\bigr)
+ =\tfrac12 N+O_P(\sqrt N).
+\end{equation}
+In particular weak DML fails.
+\end{theorem}
+\begin{proof}
+The projection is exactly Theorem~\ref{plane}. During the block
+$k^2+j$, $1\le j\le2k+1$, write $z_i(n)$ for the coordinate at time $n$.
+After the initial reflection,
+\begin{equation}\label{prod}
+ z_i(k^2+j)=(1-z_i(k^2))\prod_{t=-k}^{j-k-1}r_i(t).
+\end{equation}
+The full product is one by \eqref{input}. Each square thus flips the
+endpoint value for the next square. All partial products are nonzero,
+which proves the block description.
+
+Changing $P$ on finitely many indices costs $O_P(1)$. Suppose $P$ is
+periodic of period $d$ and density $\delta$. In a block of length $L$
+the mismatch count is $\delta L+O(d)$ for even $k$ and $(1-\delta)L+O(d)$
+for odd $k$. Adjacent lengths differ by two, so each pair contributes
+half its total length up to $O(d)$. There are $O(\sqrt N)$ pairs and the
+unpaired final portion costs $O(\sqrt N)$. This proves \eqref{sym}.
+Taking $P$ empty gives density $1/2$. No finite union of progressions can
+account for $H$ up to even a set of natural density zero.
+\end{proof}
+
+\section{Dimension from the zeros and poles}
+
+For $\alpha\in\C/\Z$ define the finitely supported integer columns
+\[
+ v_i(\alpha)=\sum_{a\in\alpha}\ord_a(r_i),\qquad
+ b=\dim_\Q\operatorname{span}_{\Q}\{v_1,\ldots,v_m\}.
+\]
+Zeros have positive order. Products of sequences and rational shift
+quotients are classical in difference algebra, see
+\cite[Theorems 9.1--9.2]{S}. We give the elimination for the even blocks
+and the dimension argument in full.
+
+\begin{theorem}\label{dimension}
+The Zariski closure of the orbit of the origin under $F_r$ has dimension
+$2+b$. In particular the orbit is dense exactly when the columns are
+linearly independent over $\Q$.
+\end{theorem}
+\begin{proof}
+Choose a basis indexed by $I\subseteq\{1,\ldots,m\}$. First project to
+$x,y,(z_i)_{i\in I}$. Fix any integer $y$. For all sufficiently large even
+$k$, formula \eqref{prod} with $j=k+y$ gives
+\[
+ Z_i(k)=\prod_{t=-k}^{y-1}r_i(t),\qquad
+ \frac{Z_i(k+2)}{Z_i(k)}=R_i(k)=r_i(-k-1)r_i(-k-2).
+\]
+For $u\in\C$ the sum of the orders of $R_i$ over $u+2\Z$ is precisely
+$v_i(-u-1+\Z)$, since the two factors cover the two parities of that
+integer-translation class.
+
+There is no nonzero polynomial relation over $\C(k)$ among these $Z_i$
+valid at all sufficiently large even $k$. Otherwise choose such a
+relation $\sum_\nu c_\nu(k)Z(k)^\nu=0$ of minimal support. It has at
+least two terms, since each $Z_i(k)$ is nonzero. Shifting by two gives
+the same monomials with coefficients $c_\nu(k+2)R(k)^\nu$.
+Eliminating a single term gives a shorter relation unless the two
+coefficient lists are proportional over $\C(k)$. For distinct exponents
+$\mu,\nu$ this forces
+\[
+  C(k+2)/C(k)=R(k)^{\nu-\mu},\qquad C=c_\mu/c_\nu.
+\]
+The sum of orders on every $u+2\Z$ is zero on the left by telescoping.
+On the right this would give a nontrivial dependence of the basis
+columns, a contradiction.
+
+By \eqref{slice} substitution for $x$ at fixed $y$ is an injective
+polynomial substitution, since its value is nonconstant in $k$. Thus a
+polynomial vanishing on the projection vanishes on each such horizontal
+slice, hence identically. This gives the lower bound $2+b$, also when
+$I$ is empty.
+
+For the upper bound, take $i\notin I$ and choose integers $d_i>0$ and
+$e_{ih}$ so that $d_i v_i=\sum_{h\in I}e_{ih}v_h$. The rational function
+$B_i=r_i^{d_i}\prod_{h\in I}r_h^{-e_{ih}}$ has zero total order on
+each coset. Consequently
+\begin{equation}\label{factor}
+ B_i(t)=c_i\,G_i(t+1)/G_i(t),\qquad c_i\in\{1,-1\},
+\end{equation}
+where $G_i$ is rational and regular and nonzero at all integers.
+Indeed on each occupied coset prescribe
+$\ord_{a+n}G_i=\sum_{\ell<n}\ord_{a+\ell}B_i$. This has finite support,
+so a product of powers of linear factors realizes it. The quotient in
+\eqref{factor} has the required finite orders. The remaining constant is
+$\pm1$ by taking the limit at infinity in $B_i(t)B_i(-t)=1$.
+
+In the nonzero blocks multiplication of \eqref{factor} from $-k$ to
+$y-1$ followed by squaring yields
+\[
+ z_i^{2d_i}=\left(\frac{G_i(y)}{G_i(-k)}\right)^2
+                \prod_{h\in I}z_h^{2e_{ih}} .
+\]
+Consider the open parameter space $(k,y,(z_h)_{h\in I})$ where the
+basis coordinates and all indicated rational factors are defined and
+nonzero. Adjoining the other $z_i$ by these monic equations is finite
+over that space since powers reduce to ones of exponent below $2d_i$ in
+each added variable. Equivalently, on each irreducible component the
+added coordinates are algebraic over the field generated by the
+parameters. The image under \eqref{slice}, retaining $y,z$, therefore
+has closure of dimension at most $2+b$. It contains all nonzero blocks.
+The zero blocks and the initial point lie on $z=\mathbf0$, of dimension
+two. This proves the upper bound.
+\end{proof}
+
+\begin{corollary}
+For $m=1$ and $r(t)=(a-t)/(a+t)$ with $a\in\Q\setminus\Z$, the orbit is
+dense precisely when $2a\notin\Z$. In particular $a=1/3$ gives a dense
+counterexample to weak DML on $\A^3$ defined over $\Q$.
+\end{corollary}
+\begin{proof}
+The zero and pole contribute in different classes exactly when their
+difference $2a$ is nonintegral. For comparison, at $a=1/2$ direct
+telescoping gives $z=(-1)^j(-2k-1)/(2y-1)$ in the nonzero blocks, hence
+the entire orbit satisfies
+\[
+ z\bigl((2y-1)^2(z^2-1)+8x\bigr)=0 .
+\]
+The visits remain the same in both examples.
+\end{proof}
+
+By Theorem~\ref{curve}, ambient dimension three and closed target
+dimension two are minimal for a failure of weak DML on an irreducible
+variety. All failures here use changes of rule on constructible pieces.
+The results leave the usual conjecture for morphisms untouched.
+
+\paragraph{Verification scope.} The complete complex-plane square-return theorem of the short paper, including the piecewise affine bijection, exact square return times, Zariski density of the orbit and its line hits, and generic nonreturn over the rational function field, has been checked in Lean 4.19.0. The companion \texttt{lean/README.md} identifies the exact theorems and replay instructions. The broader weak DML, higher-dimensional and multiplier sections of this full paper remain written proofs; neither these sections nor the entire companion are claimed to be formally verified. No claim of independent priority or peer review is made.
+
+\par\smallskip\noindent\textbf{Contribution and disclosure.} John DI: research direction and organization. AI-assisted mathematical derivations and drafting; Dot coordinated the proof checks and review. Neither this draft nor the machine proof is a claim of human-only derivation, external peer review, or priority. Original project prose: CC BY 4.0; third-party material retains its own terms.
+
+\begin{thebibliography}{9}
+\bibitem{BGT} J.~P. Bell, D. Ghioca and T.~J. Tucker,
+\href{https://personal.math.ubc.ca/~dghioca/papers/dml4.pdf}{The dynamical
+Mordell--Lang problem for Noetherian spaces}, Theorem 1.4 and Corollary 1.5.
+\bibitem{S} C. Schneider,
+\href{https://arxiv.org/abs/0808.2596}{Parameterized telescoping proves
+algebraic independence of sums}, arXiv:0808.2596, \S9.
+\bibitem{X} J. Xie,
+\href{https://arxiv.org/abs/2307.05885v2}{Around the dynamical Mordell--Lang
+conjecture}, arXiv:2307.05885v2, Theorems 3.2 and 5.2,
+\S9.2, Question 9.9.
+\end{thebibliography}
+\end{document}
