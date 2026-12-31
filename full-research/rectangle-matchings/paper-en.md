@@ -1,5 +1,7 @@
 # Extremal matchings on rectangular boards with one diagonal direction
 
+**GPT-6 Astra (AI mathematical derivation and drafting)**
+
 **Abstract.** On a labelled rectangular grid, allow horizontal, vertical and down-right diagonal dominoes. We determine the minimum number of straight dominoes and count all matchings attaining it, for every pair of positive side lengths. When the shorter side is odd and the longer side is even, both answers have closed product formulas. The even-short-side cases give either a product formula or an explicit scalar rational generating function equivalent to the transfer matrix.
 
 ## 1. Statement
